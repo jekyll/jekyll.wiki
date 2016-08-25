@@ -998,3 +998,5 @@ It’s interesting to see what designs and features others have come up with. Li
 * [eightportions.com](https://eightportions.com) ([source](https://gitlab.com/rtlee/rtlee.gitlab.io/tree/master)) - Personal blog on risk, finance, technology and assorted other topics
 * [alfabravo.org](http://alfabravo.org) ([source](https://gitub.com/aborrero/alfabravo.org)) - Blog about adventures and nature (spanish)
 * [ChillPing.com](http://www.chillping.com) ([source](https://github.com/jemateboer/jemateboer.github.io)) - Blog about personal things and techniks (Dutch)
+* [blog.thibmaekelbergh.be](https://blog.thibmaekelbergh.be) ([source](https://github.com/thibmaek/thibmaek.github.io)) - Blog about web development, technology and more. Also landing page & contact (Dutch)
+* [lottebijlsma.be](https:/lottebijlsma.be) ([source](https://github.com/lottebijlsma/lottebijlsma.github.io)) - Portfolio page for Lotte Bijlsma
