@@ -449,7 +449,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Gets.co](http://gets.co) ([source](https://github.com/feir/feir.github.io)) – Thoughts during the new startup. (Chinese, 中文)
 * [Chris Down](http://chrisdown.name) ([source](https://github.com/cdown/chrisdown.name)) – Personal website
 * [HPSTR](http://mmistakes.github.io/hpstr-jekyll-theme) ([source](https://github.com/mmistakes/hpstr-jekyll-theme)) – A Jekyll theme with modern design sensibilities, responsive layouts, support for large feature images, Disqus commenting, Pygments and Coderay syntax highlighting styles, Grunt build script, sample 404 page, and more.
-  * [habd.as](http://habd.as/) ([source](https://github.com/jhabdas/habd.as)) ([container](https://hub.docker.com/r/jhabdas/habd.as/)) - [HPSTR Theme](https://mademistakes.com/work/hpstr-jekyll-theme/) with analytics support, deep links, post snippets [and more](https://github.com/jhabdas/habd.as#features).
 * [StrathSEDS](http://www.strathseds.org) ([source](https://github.com/strathseds/strathseds.org)) – Students for the Exploration and Development of Space at the University of Strathclyde
 * [I’m Troy](http://troy.im) ([source](https://github.com/troyswanson/troyswanson.github.io)) – The personal website/blog of Troy Swanson
 * [Tamas Nagy](http://tamasnagy.me) ([source](https://github.com/tamaslnagy/tamaslnagy.github.io)) – Tamas Nagy’s personal blog on science, technology, open-source, and minimalism.
@@ -1000,3 +999,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [ChillPing.com](http://www.chillping.com) ([source](https://github.com/jemateboer/jemateboer.github.io)) - Blog about personal things and techniks (Dutch)
 * [blog.thibmaekelbergh.be](https://blog.thibmaekelbergh.be) ([source](https://github.com/thibmaek/thibmaek.github.io)) - Blog about web development, technology and more. Also landing page & contact (Dutch)
 * [lottebijlsma.be](https:/lottebijlsma.be) ([source](https://github.com/lottebijlsma/lottebijlsma.github.io)) - Portfolio page for Lotte Bijlsma
+* [habd.as](https://habd.as/) ([source](https://github.com/jhabdas/habd.as)) - Building the future Web
