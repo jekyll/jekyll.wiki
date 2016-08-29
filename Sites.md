@@ -706,7 +706,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Sara Iris Garcia] (http://montjoile.github.io/) ([source](https://github.com/montjoile/montjoile.github.io)) - Personal blog and portfolio
 * [org-trello] (http://org-trello.github.io/) ([source](https://github.com/org-trello/org-trello.github.io)) - org-trello's documentation
 * [ibrother](http://blog.ibrother.me) ([source](https://github.com/ibrother/jekyll-omega-theme)) – Personal blog,个人博客 (Chinese, 中文)
-* [Ivan A. Hoinacki](http://ivanhoinacki.com) ([source](https://github.com/ivanhoinacki/ivanhoinacki.com)) - Brazilian Front-end Engineer, developing website using HTML5, CSS3 and JavaScript.
+* [Ivan A. Hoinacki](http://ivanhoinacki.com) ([source](https://github.com/ivanhoinacki/ivanhoinacki.com)) - A front-end developer, expert in AngularJS who lives in Brazil.
 * [Stefan Imhoff](http://stefanimhoff.de/) ([source](https://github.com/kogakure/stefanimhoff.de-jekyll)) – Personal website and blog (running Jekyll + Gulp.js)
 * [Premkumar Masilamani](http://blog.smileprem.com/) ([source](https://github.com/prem82/prem82.github.io)) – Personal blog for Prem using Modified Poole Theme
 * [Plato Frugal](http://platofrugal.com) ([source](https://github.com/platofrugal/blog)) - A food blog for modest and clean fitness recipes
