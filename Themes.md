@@ -117,3 +117,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Labrador - Single page with blog ([source](https://github.com/donini/labrador-jekyll-theme), [demo](http://donini.me))
 * Jackal - Yet another minimal theme. ([source](https://github.com/clenemt/jackal), [demo](https://clenemt.github.io/jackal/))
 * StellarEnhanced ([source](https://github.com/auv-iitk/auv-iitk.github.io), [demo](http://auv-iitk.github.io/))
+* Researcher - Single Column, monospace resume template ([source](https://github.com/bk2dcradle/researcher), [demo](https://ankitsultana.me/researcher/))
