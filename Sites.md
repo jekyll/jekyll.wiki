@@ -1000,3 +1000,5 @@ It’s interesting to see what designs and features others have come up with. Li
 * [blog.thibmaekelbergh.be](https://blog.thibmaekelbergh.be) ([source](https://github.com/thibmaek/thibmaek.github.io)) - Blog about web development, technology and more. Also landing page & contact (Dutch)
 * [lottebijlsma.be](https:/lottebijlsma.be) ([source](https://github.com/lottebijlsma/lottebijlsma.github.io)) - Portfolio page for Lotte Bijlsma
 * [habd.as](https://habd.as/) ([source](https://github.com/jhabdas/habd.as)) - Building the future Web
+* [lakshman.me](https://lakshman.me) ([source](https://github.com/lakshmanbasnet/lakshmanbasnet.github.io)
+) - Personal Blog on travel, life and technology
