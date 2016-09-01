@@ -118,3 +118,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Jackal - Yet another minimal theme. ([source](https://github.com/clenemt/jackal), [demo](https://clenemt.github.io/jackal/))
 * StellarEnhanced ([source](https://github.com/auv-iitk/auv-iitk.github.io), [demo](http://auv-iitk.github.io/))
 * Researcher - Single Column, monospace resume template ([source](https://github.com/bk2dcradle/researcher), [demo](https://ankitsultana.me/researcher/))
+* Stepbystep - Simple Clear Blog with RWD (响应式网页设计), support post subdirs as categories (支持文章路径作为目录) ([source](https://github.com/jokinkuang/stepbystep))
