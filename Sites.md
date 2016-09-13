@@ -285,7 +285,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Vic Vijayakumar](http://vicvijayakumar.com/) ([source](https://github.com/needcaffeine/vicvijayakumar.com)) – An experiment in documentation, using Initializr and Twitter Bootstrap.
 * [Dylan Vassallo](http://dylanv.org/) ([source](https://github.com/dylanvee/dylanvee.github.com)) – Personal blog
 * [51hosting Knowledge Base](http://kb.51hosting.com) ([source](https://github.com/naokij/kb.51hosting.com)) – Knowledge base for 51hosting.com
-* [傅唯一的日志](http://www.fuweiyi.com) ([source](https://github.com/onlyfu/logs)) – Personal blog. (Simplified Chinese, 简体中文)
 * [Charmeleon’s Blog](http://charmeleon.github.com/) ([source](https://github.com/charmeleon/charmeleon.github.com)) – Personal blog.
 * [The Escaped](http://descaped.com/) ([source](https://github.com/theescaped/theescaped.github.com)) – A Moroccan English based opinion site focusing on entrepreneurship, politics, and education.
 * [Jacques BH](http://jacques.sh/) ([source](https://github.com/jacquesbh/jacquesbh.github.com)) – The blog of a Magento certified developer (French)
