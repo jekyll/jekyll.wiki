@@ -1010,3 +1010,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Mathilde Rouault](http://mathilderouault.com/) ([source](https://github.com/mathilderouault/mathilderouault.github.io)
 ) - Personal site
 * [latex-project.org](https://www.latex-project.org/) ([source](https://github.com/latex3/latex3.github.io)) - The LaTeX3 Project website
+* [daodaoliang](https://daodaoliang.github.io) ([source](https://github.com/daodaoliang/daodaoliang.github.io)) - 刀刀亮的个人博客
