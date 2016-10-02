@@ -1012,4 +1012,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [latex-project.org](https://www.latex-project.org/) ([source](https://github.com/latex3/latex3.github.io)) - The LaTeX3 Project website
 * [daodaoliang](https://daodaoliang.github.io) ([source](https://github.com/daodaoliang/daodaoliang.github.com)) - 刀刀亮的个人博客
 * [himsel.me](http://himsel.me) ([source](https://github.com/lukas-h/lukas-h.github.io)) - Another personal Blog
-* [Empiresmod](http://empiresmod.com) ([source](https://github.com/EmpiresCommunity/website)) - Free but old indie game, RTS/FPS
+* [Empiresmod](http://empiresmod.com) ([source](https://github.com/EmpiresCommunity/website)) - Free indie RTS/FPS game site
