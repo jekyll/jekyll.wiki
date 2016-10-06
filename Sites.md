@@ -1013,3 +1013,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [daodaoliang](https://daodaoliang.github.io) ([source](https://github.com/daodaoliang/daodaoliang.github.com)) - 刀刀亮的个人博客
 * [himsel.me](http://himsel.me) ([source](https://github.com/lukas-h/lukas-h.github.io)) - Another personal Blog
 * [kaunteya.github.io](https://kaunteya.github.io/) ([source](https://github.com/kaunteya/kaunteya.github.io)) - Personal blog on Swift & iOS
+* [Renato Mandic](http://renatomandic.com/) ([source](https://github.com/renopeno/renatomandic.com)) - Front end dev Personal blog/Portfolio
