@@ -601,7 +601,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Eric Lagegren](http://www.ericlagergren.com) ([source](https://github.com/EricLagerg/EricLagerg.github.io) & [template](https://github.com/EricLagerg/mytemplate)) – Personal website, blog, portfolio, etc.
 * [ShellDone](http://shelldone.com) ([source](https://github.com/shelldonegao/blog)) – Personal Blog(Chinese,中文)
 * [码志](http://mazhuang.org) ([source](https://github.com/mzlogin/mzlogin.github.io)) – Personal Website, about coding and life.(in Chinese)
-* [Block-log](http://anandu.info/block-log) ([source](https://github.com/anandubajith/block-log)) – a responsive Jekyll theme focused on minimalism for personal blogs.
 * [Klaus Ganser](http://kganser.com) ([source](https://github.com/kganser/kganser.github.com)) – Personal website
 * [Jeffrey’s Ruminations](http://www.jeffreyrandow.org) ([source](https://github.com/jeffreycentex/jeffreycentex.github.io)) – Personal Blog based on modified Bootstrap forked from Jordan Thornquist’s theme
 * [Yousef Raffa’s Personal Blog](http://yraffah.com) ([source](https://github.com/yraffah/yraffah.github.io)) – A personal blog on entrepreneurship, photography, web, and running in Saudi Arabia.
