@@ -121,4 +121,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Stepbystep - Simple Clear Blog with RWD (响应式网页设计), support post subdirs as categories (支持文章路径作为目录) ([source](https://github.com/jokinkuang/stepbystep))
 * Trophy - Simple blog theme with transitions ([source](https://github.com/thomasvaeth/trophy-jekyll), [demo](http://thomasvaeth.com/trophy-jekyll/))
 * Light material - uncomplicated theme, good to build your personal site ([source](https://github.com/lukas-h/lukas-h.github.io), [demo](http://himsel.me))
-* Jekyll Theme HackCSS - Dead simple CSS framework now with Jekyll ([source](https://github.com/wemake-services/jekyll-theme-hackcss), [demo](https://wemake-services.github.io/jekyll-theme-hackcss/)).
+* Jekyll Theme HackCSS - Dead simple CSS framework now with Jekyll ([source](https://github.com/wemake-services/jekyll-theme-hackcss), [demo](https://wemake-services.github.io/jekyll-theme-hackcss/))
