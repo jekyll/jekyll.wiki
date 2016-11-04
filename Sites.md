@@ -1015,3 +1015,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Renato Mandic](http://renatomandic.com/) ([source](https://github.com/renopeno/renatomandic.com)) - Front end dev Personal blog/Portfolio
 * [BeezTEM](https://beeztem.github.io) ([source](https://www.github.com/beeztem/beeztem.github.io)) - Personal blog and project site
 * [Apache ORC project](https://orc.apache.org) ([source](https://github.com/apache/orc/tree/master/site)) - Apache ORC website
+* [Junade Ali](https://icyapril.com) ([source](https://github.com/IcyApril/icyapril.github.io)) - Personal blog
