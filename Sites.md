@@ -998,7 +998,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [blog.thibmaekelbergh.be](https://blog.thibmaekelbergh.be) ([source](https://github.com/thibmaek/thibmaek.github.io)) - Blog about web development, technology and more. Also landing page & contact (Dutch)
 * [lottebijlsma.be](https:/lottebijlsma.be) ([source](https://github.com/lottebijlsma/lottebijlsma.github.io)) - Portfolio page for Lotte Bijlsma
 * [habd.as](https://habd.as/) ([source](https://github.com/jhabdas/habd.as)) - Building the future Web
-* [lakshman](https://lakshman.me) ([source](https://github.com/lakshmanbasnet/lakshmanbasnet.github.io)
+* [lakshman](http://blog.lakshmanbasnet.com) ([source](https://github.com/lakshmanbasnet/lakshmanbasnet.github.io)
 ) - Personal Blog on travel, life and technology
 * [Step By Step](http://jokinkuang.github.io) ([source](https://github.com/jokinkuang/jokinkuang.github.io)
 ) - Personal Blog (一个简明响应式博客)
@@ -1016,3 +1016,5 @@ It’s interesting to see what designs and features others have come up with. Li
 * [BeezTEM](https://beeztem.github.io) ([source](https://www.github.com/beeztem/beeztem.github.io)) - Personal blog and project site
 * [Apache ORC project](https://orc.apache.org) ([source](https://github.com/apache/orc/tree/master/site)) - Apache ORC website
 * [Junade Ali](https://icyapril.com) ([source](https://github.com/IcyApril/icyapril.github.io)) - Personal blog
+* [Puza Sharma](http://www.puzasharma.com) ([source](https://github.com/lakshmanbasnet/puzasharma)
+) - Personal Site of Nepali Actress Puza Sharma
