@@ -1018,3 +1018,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Junade Ali](https://icyapril.com) ([source](https://github.com/IcyApril/icyapril.github.io)) - Personal blog
 * [Puza Sharma](http://www.puzasharma.com) ([source](https://github.com/lakshmanbasnet/puzasharma)
 ) - Personal Site of Nepali Actress Puza Sharma
+* [Undiscovered Attractions](https://undiscoveredattractions.com) ([source](https://github.com/UndiscoveredAttractions/undiscoveredattractions.github.io)) - Travel blog using a custom edit of the halve theme
