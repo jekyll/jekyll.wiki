@@ -67,7 +67,7 @@ It's interesting to see what designs and features others have come up with. Link
 * mdl-jekyll - ([source](https://github.com/getaclue/mdl-jekyll), [demo](https://getaclue.github.io/mdl-jekyll/))
 * CodeInventory - ([source](https://github.com/codeinventory/codeinventory.github.io), [demo](http://www.codeinventory.com/))
 * Leonids - ([source](https://github.com/renyuanz/leonids), [demo](http://renyuanz.github.io/leonids/))
-* Micronaut's So Simple - ([source](https://github.com/TheMicronaut/micronaut-theme), [demo](http://themicronaut.github.io/))
+* Micronaut Tuned So Simple Theme - ([source](https://github.com/TheMicronaut/micronaut-theme), [demo](http://themicronaut.github.io/))
 * The Plain - ([source](https://github.com/heiswayi/the-plain), [demo](http://heiswayi.github.io/the-plain/))
 * Daktilo - ([source](https://github.com/kronik3r/daktilo), [demo](http://daktilo.github.io/))
 * Stylish Portfolio - ([source](https://github.com/volny/stylish-portfolio-jekyll), [demo](https://volny.github.io/stylish-portfolio-jekyll/))
