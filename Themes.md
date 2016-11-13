@@ -123,3 +123,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Light material - uncomplicated theme, good to build your personal site ([source](https://github.com/lukas-h/lukas-h.github.io), [demo](http://himsel.me))
 * Jekyll Theme HackCSS - Dead simple CSS framework now with Jekyll ([source](https://github.com/wemake-services/jekyll-theme-hackcss), [demo](https://wemake-services.github.io/jekyll-theme-hackcss/))
 * Jekyll Avalon - Materialize Jekyll theme ([source](https://github.com/joshuaavalon/Jekyll-Avalon), [demo](https://joshuaavalon.github.io/Jekyll-Avalon/))
+* Material Card Blog - Using the [MDL](https://getmdl.io) framework. ([source](https://github.com/zogthealien/material-card-blog), [demo](https://zogthealien.tk/material-card-blog/))
