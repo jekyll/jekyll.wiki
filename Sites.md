@@ -1023,4 +1023,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [FATZOMBI](http://fatzombi.github.io/) ([source](http://github.com/fatzombi/fatzombi.github.io)) - a simple themed, personal blog & distopia
 * [Fri Rasyidi](http://frirasyidi.com/) ([source](http://github.com/frirasyidi/frirasyidi.github.io))
 * [David Young](https://blog.davidyoung.tech) ([source](http://github.com/dayvidwhy/blog.davidyoung.tech))
-* [Nepal Owl Festival](https://www.lakshmanbasnet.github.io/nepalowlfestival) ([source](https://github.com/lakshmanbasnet/nepalowlfestival) ) - Simple Site for Nepal Owl Festival with basic info
+* [Nepal Owl Festival](https://lakshmanbasnet.github.io/nepalowlfestival) ([source](https://github.com/lakshmanbasnet/nepalowlfestival) ) - Simple Site for Nepal Owl Festival with basic info
