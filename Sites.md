@@ -1024,3 +1024,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Fri Rasyidi](http://frirasyidi.com/) ([source](http://github.com/frirasyidi/frirasyidi.github.io))
 * [David Young](https://blog.davidyoung.tech) ([source](http://github.com/dayvidwhy/blog.davidyoung.tech))
 * [Nepal Owl Festival](https://lakshmanbasnet.github.io/nepalowlfestival) ([source](https://github.com/lakshmanbasnet/nepalowlfestival) ) - Simple Site for Nepal Owl Festival with basic info
+* [Dev Haufe](https://haufe-lexware.github.io) ([source](https://github.com/Haufe-Lexware/Haufe-Lexware.github.io) ) - Haufe Group writing about Dev things, soon also about Design and other things.
