@@ -1019,7 +1019,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Puza Sharma](http://www.puzasharma.com) ([source](https://github.com/lakshmanbasnet/puzasharma)
 ) - Personal Site of Nepali Actress Puza Sharma
 * [Undiscovered Attractions](https://undiscoveredattractions.com) ([source](https://github.com/UndiscoveredAttractions/undiscoveredattractions.github.io)) - Travel blog using a custom edit of the halve theme
-* [阿拉伯的鞋匠](https://feiio.com) ([source](https://github.com/leonhe/feiio.com)) - Personal blog & project site, Custom theme (Simplified Chinese, 简体中文)
 * [FATZOMBI](http://fatzombi.github.io/) ([source](http://github.com/fatzombi/fatzombi.github.io)) - a simple themed, personal blog & distopia
 * [Fri Rasyidi](http://frirasyidi.com/) ([source](http://github.com/frirasyidi/frirasyidi.github.io))
 * [David Young](https://blog.davidyoung.tech) ([source](http://github.com/dayvidwhy/blog.davidyoung.tech))
