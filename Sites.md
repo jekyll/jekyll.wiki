@@ -1028,3 +1028,5 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Synthetase's World of Nerd](http://syntheta.se) personal blog, source [here](https://github.com/StaphSynth/StaphSynth.github.io). Site implements tagging and DISQUS integration. Also uses Jekyll-sitemap and Jekyll-SEO.
 * [OkGNow](http://okgnow.com.br/)([source here](https://github.com/OkGNow/okgnow.github.io)) - A Brazilian Google fan blog, Site implements tagging, multiuser and DISQUS integration. Also uses Jekyll-sitemap, Jekyll-SEO and Bitwiser Material Theme.
 * [jCanvas](http://projects.calebevans.me/jcanvas/) ([source](https://github.com/caleb531/jcanvas-website)) - The official website of jCanvas, the jQuery canvas library. Site implements collections for documentation, Jekyll-SEO, Jekyll-Sitemap. Theme is completely custom.
+
+* [Yateendra Sahu ] (http://yateendra.net) ([source](https://github.com/yateendra/yateendra.github.io)) - Personal blog
