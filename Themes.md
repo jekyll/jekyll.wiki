@@ -125,3 +125,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Jekyll Avalon - Materialize Jekyll theme ([source](https://github.com/joshuaavalon/Jekyll-Avalon), [demo](https://joshuaavalon.github.io/Jekyll-Avalon/))
 * Material Card Blog - Using the [MDL](https://getmdl.io) framework. ([source](https://github.com/zogthealien/material-card-blog), [demo](https://zogthealien.tk/material-card-blog/))
 * Alembic: A Jekyll boilerplate theme - ([source](https://github.com/daviddarnes/alembic), [demo](https://alembic.darn.es/))
+* HyG: Cool Concise Jekyll Blog Theme - ([source](https://github.com/Gaohaoyang/gaohaoyang.github.io), [demo](https://gaohaoyang.github.io/))
