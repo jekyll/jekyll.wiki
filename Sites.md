@@ -594,7 +594,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [sylvaindurand.org](https://sylvaindurand.org/) ([source](https://github.com/sylvaindurand/jekyll-multilingual)) – Personal website, fully multilingual, with a minimalist design and code. Some articles about Jekyll.
 * [Jeremias Menichelli](http://jeremenichelli.github.io) ([source](https://github.com/jeremenichelli/jeremenichelli.github.io)) – Personal website and blog about front end development.
 * [Ghink](http://ghink.cc/) ([source](https://github.com/celso/ghink)) – Ghink is a Github Pages, plus Jekyll, plus [InK](http://ink.sapo.pt/) boilerplate. An easy way to start a beautiful, responsive, self-hosted, blog or website.
-* [Squared Theme](http://anandu.info/squared/) ([source](https://github.com/anandubajith/squared)) – Squared Theme is a minimalistic yet beautiful Jekyll theme.
 * [Avi Aryan](http://aviaryan.github.io) ([source](https://github.com/aviaryan/aviaryan.github.com)) – Personal Website, used for hosting author’s programming works plus his blog.
 * [Signalkuppe](http://www.signalkuppe.com) ([source](https://github.com/signalkuppe/blog)) – Personal Blog, hosted on S3 and Cloudfront.
 * [Masteruby](http://masteruby.github.io) ([source](https://github.com/masteruby/masteruby.github.io)) – Personal Blog with Tutorials and Learning Resources for Ruby
