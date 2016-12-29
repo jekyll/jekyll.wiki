@@ -1031,3 +1031,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Is the Holocaust Real? Unfortunately, yes.](http://www.istheholocaustreal.com) - A strike back at Holocaust deniers and hate sites.
 * [Yarn](https://yarnpkg.com/)([source](https://github.com/yarnpkg/website)) - A next generation package management tool for JavaScript developers from Facebook, Exponent, Google, and Tilde.
 * [ShareX](https://getsharex.com) ([source](https://github.com/ShareX/sharex.github.io)) - ShareX is a free and open source program that lets you capture or record any area of your screen and share it with a single press of a key.
+* [Mathifold](http://mathifold.org/) ([source](https://github.com/mathifold/mathifold)) - Mathifold is a project whose goal is to make mathematics accessible to everybody, completely free, based on open collaboration and the best pedagogical tools.
