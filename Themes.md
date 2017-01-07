@@ -102,7 +102,7 @@ It's interesting to see what designs and features others have come up with. Link
 * CleanBlogEnhanced ([source](https://github.com/shikherverma/shikherverma.github.io), [demo](http://shikherverma.com/))
 * Gravity - Minimal. Text Based. Unopinionated. ([source](https://github.com/hemangsk/Gravity), [demo](http://hemangsk.github.io/Gravity))
 * Captain's Log - ([source](https://github.com/mashlo/captains-log/), [demo](http://mashlo.github.io/captains-log/))
-* BlogInn - ([source](http://themeforest.net/item/bloginn-bold-theme-for-jekyll/15504914), [demo](http://bloginn-jekyll.justgoodthemes.com/))
+* BlogInn - ([source](http://themeforest.net/item/bloginn-bold-theme-for-jekyll/15504914), [demo](http://bloginn-jekyll.justgoodthemes.net/))
 * Havee - ([source](https://github.com/iHavee/iHavee.github.io), [demo](http://ihavee.github.io/))
 * Yummy - ([source](https://github.com/DONGChuan/Yummy-Jekyll), [demo](http://dongchuan.github.io/))
 * Orange - ([source](https://github.com/talentedunicorn/orange), [demo](http://talentedunicorn.github.io/orange))
