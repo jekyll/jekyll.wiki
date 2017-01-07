@@ -126,3 +126,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Material Card Blog - Using the [MDL](https://getmdl.io) framework. ([source](https://github.com/zogthealien/material-card-blog), [demo](https://zogthealien.tk/material-card-blog/))
 * Alembic: A Jekyll boilerplate theme - ([source](https://github.com/daviddarnes/alembic), [demo](https://alembic.darn.es/))
 * HyG: Cool Concise Jekyll Blog Theme - ([source](https://github.com/Gaohaoyang/gaohaoyang.github.io), [demo](https://gaohaoyang.github.io/))
+* BlogBox: Minimal and Bold Theme for Jekyll - ([source](https://themeforest.net/item/blogbox-minimal-and-bold-theme-for-jekyll/19244718), [demo](http://blogbox-jekyll.justgoodthemes.net/))
