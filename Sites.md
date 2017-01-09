@@ -766,7 +766,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Danyal Zia](http://danyalzia.com) ([source](https://github.com/danyalzia/danyalzia.github.io)) - Danyal Zia's thoughts on software development, personal development, blogging and entrepreneurship.
 * [Hybrid SyntaX](http://hybridsyntax.com) ([source](https://github.com/Hybrid-SyntaX/hybrid-syntax.github.io)) - Abbas Allahyari's blog on programming (English, فارسی)
 * [Fernando Miguel Hahne](http://fernandomhahne.github.io/) ([source](https://github.com/fernandomhahne/fernandomhahne.github.io)) - My personal blog
-* [clburlison.com](https://clburlison.com/) ([source](https://github.com/clburlison/clburlison.github.io)) - Personal blog
 * [Argo Liivanurm](http://arghh.github.io/) ([source](https://github.com/Arghh/arghh.github.io)) - Personal Blog
 * [18f.gsa.gov](https://18f.gsa.gov)  ([source](https://github.com/18F/18f.gsa.gov)) - US Government agency website
 * [Hexagenic.net](http://hexagenic.net) ([source](https://github.com/hexagenic/hexagenic.github.io)) - Personal blog
