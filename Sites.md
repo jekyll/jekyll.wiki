@@ -10,7 +10,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Development Seed](http://developmentseed.org/) ([source](http://developmentseed.org/blog/2011/09/09/jekyll-github-pages/))
 * [Rails Developer London](http://www.jackkinsella.ie/) ([source](https://github.com/jackkinsella/Personal-Site-of-Jack-Kinsella)) – Heroku ready and search engine optimised portfolio site and blog of Jack Kinsella.
 * [Tagaholic](http://tagaholic.me/) ([source](http://github.com/cldwalker/cldwalker.github.com)) – Machine tags and js are used to organize posts and calculate related posts.
-* [favrik.com](http://favrik.com/) ([source](http://github.com/favrik/favrik.com/))
 * [Cyborg Institute](http://www.cyborginstitute.com/) ([source](http://cyborginstitute.net/git/?p=cyborginstitute.com.git;a=summary)) – Uses Jekyll to power the whole site (save the wiki). Uses the same version of the code as tychoish, above.
 * [MacMillan Films](http://www.macmillanfilms.com/) ([source](https://github.com/macmillanfilms/macmillanfilms.github.io)) – Simple conversion of modified WordPress theme. Displays basic static eCommerce.
 * [Buildr](http://buildr.apache.org/) ([source](https://github.com/assaf/buildr/tree/master/doc)) – Generate the site with Jekyll, and use PrinceXML to [generate PDF out of it](http://blog.labnotes.org/2009/03/14/buildr-how-we-generate-the-documentation-web-site-and-pdf/).
@@ -29,8 +28,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Cory Ondrejka](http://cory.github.com/) ([source](http://github.com/cory/cory.github.com/tree/master)) – My regularly updated personal blog, talks, open source projects, etc...
 * [Alex Payne](http://al3x.net/) ([source](http://github.com/al3x/al3x.github.com/tree/master))
 * [Jason Rudolph](http://jasonrudolph.com/) ([source](http://github.com/jasonrudolph/jasonrudolph.com)) – Tags implemented with JavaScript to build URL for Google Custom Search Engine.
-* [Brandon Mathis](http://brandonmathis.com/) ([source](http://github.com/imathis/design-enthusiast/)) using [Octopress blogging framework](http://github.com/imathis/octopress) – Personal blog on interactive design and my work portfolio.
-* [80KV](http://80kv.com/) ([source](http://github.com/crossblaim/80kv-jekyll/tree/master)) – Personal blog of Claudio Perez Gamayo, english and spanish.
 * [George Ornbo](http://shapeshed.github.com/) ([source](http://github.com/shapeshed/shapeshed.github.com/)) – An experimental site for George Ornbo’s open source code using HTML5, CSS3 and JSON. Integrates with Lighthouse for ticketing.
 * [Ali Polatel](http://alip.github.com/) ([source](http://github.com/alip/alip.github.com/tree/master))
 * [Under the hat, a weblog written by 10to1](http://blog.10to1.be) ([source](http://github.com/10to1/10to1.github.com))
@@ -48,7 +45,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [kle•pas](http://klepas.org/) ([source](http://github.com/klepas/klepas.org/)) – Personal site of Simon Pascal Klein.
 * [Aaron Kalin](http://www.martinisoftware.com/) ([source](http://github.com/martinisoft/martinisoft.github.com))
 * [Alex Coles](http://alexbcoles.com/) ([source](http://github.com/myabc/myabc.github.com/))
-* [Damien Mathieu](http://42.dmathieu.com/) ([source](http://github.com/dmathieu/dmathieu.github.com/))
 * [Ruby on ZiGzAg](http://zigzag.github.com/) ([source](http://github.com/zigzag/zigzag.github.com/))
 * [wulfovitch.net](http://wulfovitch.net/) ([source](http://github.com/wulfovitch/wulfovitch.net)) / [fork](http://github.com/tatey/jekylless) – Personal blog covering programming topics
 * [Drivemeup carpooling](http://drivemeup.github.com/) ([source](http://github.com/drivemeup/drivemeup.github.com)) – Drivemeup Blog (English and French).
@@ -66,8 +62,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [skim](http://skim.la/) ([source](http://sl4m.github.com/)) – Ruby, rails on windows environment.
 * [Zach Holman](http://zachholman.com/) ([source](https://github.com/holman/left)) – @holman blogs on Apple, Ruby, and startups. And bank robberies.
 * [Rich Grundy](https://www.richgrundy.com/) ([source](https://github.com/balinterdi/balinterdi.github.com)) – Personal blog of @RichGuk.
-* [Andrew Heiss](http://www.andrewheiss.com/) ([source](http://github.com/andrewheiss/ah-jekyll) / [Jekyll fork](http://github.com/andrewheiss/jekyll)) – Custom fork that allows for custom Ruby filters in /_lib/, making tag pages simple. Also has support for caching Pygments.Uses a rakefile for deploying and building.
-* [Which Ruby CMS Should I Use?](http://whichrubycmsshouldiuse.com/) ([source](http://github.com/ychaker/whichrubycmsshouldiuse.com)) – A project to help understand the Ruby CMS ecosystem.
+* [Andrew Heiss](http://www.andrewheiss.com/) ([source](http://github.com/andrewheiss/ah-jekyll) / [Jekyll fork](http://github.com/andrewheiss/jekyll)) – Custom fork that allows for custom Ruby filters in /_lib/, making tag pages simple. Also has support for caching Pygments.Uses a rakefile for deploying and building..
 * [Ronin](http://ronin-ruby.github.com/) ([source](http://github.com/ronin-ruby/ronin-ruby.github.com/)) – Project website for Ronin, a Ruby platform for exploit development and security research.
 * [Kodfabrik Blog](http://io.kodfabrik.com/) ([source](http://github.com/azer/io.kodfabrik.com), [posts](http://github.com/azer/posts))
 * [ESWAT](http://eswat.ca/) ([source](http://github.com/eswat/deunan)) – Simple blog and stuff about me (my site has changed but I forked the original theme in the source link).
