@@ -129,3 +129,4 @@ It's interesting to see what designs and features others have come up with. Link
 * BlogBox: Minimal and Bold Theme for Jekyll - ([source](https://themeforest.net/item/blogbox-minimal-and-bold-theme-for-jekyll/19244718), [demo](http://blogbox-jekyll.justgoodthemes.net/))
 * Thinkspace - ([source](https://github.com/heiswayi/thinkspace), [demo](http://heiswayi.github.io/thinkspace/))
 * TextLog - ([source](https://github.com/heiswayi/textlog), [demo](http://heiswayi.github.io/textlog))
+* Lagrange - ([source](https://github.com/LeNPaul/Lagrange), [demo](https://lenpaul.github.io/Lagrange/))
