@@ -1032,3 +1032,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Tampa Bay Book Group](http://www.tampabaybookgroup.org/) ([source](https://github.com/scottcwilson/ort)) - Site for a book club
 * [Art Bergmann](http://artbergmann.com/) ([source](https://github.com/va7sdf/artbergmann)) - Official website of Art Bergmann, anti-hero-iconoclast of Canadian music for over 40 years.
 * [Gordon Celesta](http://gordon.celesta.me/) ([source](https://github.com/va7sdf/va7sdf.github.io)) - Personal Blog.
+* [Dav Chana - i.dc1.in](https://i.dc1.in/) ([source](https://gitlab.com/davch/dc1-blog/tree/deploy)) - Personal Blog.
