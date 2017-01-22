@@ -1030,3 +1030,5 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Dog2puppy](https://www.dog2puppy-github.tk/) ([source](https://github.com/Dog2puppy/dog2puppy.github.io)) - My personal website
 * [technicat](https://technicat.github.io/) ([source](https://github.com/technicat/technicat.github.io)) - Site for Technicat LLC
 * [Tampa Bay Book Group](http://www.tampabaybookgroup.org/) ([source](https://github.com/scottcwilson/ort)) - Site for a book club
+* [Art Bergmann](http://artbergmann.com/) ([source](https://github.com/va7sdf/artbergmann)) - Official website of Art Bergmann, anti-hero-iconoclast of Canadian music for over 40 years.
+* [Gordon Celesta](http://gordon.celesta.me/) ([source](https://github.com/va7sdf/va7sdf.github.io)) - Personal Blog.
