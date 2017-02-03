@@ -1035,3 +1035,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Dav Chana - i.dc1.in](https://i.dc1.in/) ([source](https://gitlab.com/davch/dc1-blog/tree/deploy)) - Personal Blog.
 * [Regular expressions in Delphi(pascal), multilingual site](https://regexpstudio.com/) ([source](https://github.com/masterandrey/regexpstudio.com))
 * [LineageOS Wiki](http://wiki.lineageos.org/) ([source](https://github.com/LineageOS/lineage_wiki))
+* [Blog Muhammad Zaini](http://muhammadzaini.com/blog) ([source](https://github.com/mzaini30/blog)) - Personal Blog about mindset and code (Indonesian language)
