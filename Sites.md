@@ -1038,3 +1038,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Blog Muhammad Zaini](http://muhammadzaini.com/blog) ([source](https://github.com/mzaini30/blog)) - Personal Blog about mindset and code (Indonesian language)
 * [Matthis Duarte](https://matthisduarte.com/) - A blog about marketing and communication.
 * [Juliano Boesel Mohr](http://www.juliaaano.com/) ([source](https://github.com/juliaaano/juliaaano.github.io)) - A blog about software engineering.
+* [Victor Caldas(http://www.victorcaldas.com/) ([source](https://github.com/vcaldas/vcaldas.github.io)) - Personal and academic website.
