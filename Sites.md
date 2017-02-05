@@ -1037,3 +1037,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [LineageOS Wiki](http://wiki.lineageos.org/) ([source](https://github.com/LineageOS/lineage_wiki))
 * [Blog Muhammad Zaini](http://muhammadzaini.com/blog) ([source](https://github.com/mzaini30/blog)) - Personal Blog about mindset and code (Indonesian language)
 * [Matthis Duarte](https://matthisduarte.com/) - A blog about marketing and communication.
+* [Juliano Boesel Mohr](http://www.juliaaano.com/) ([source](https://github.com/juliaaano/juliaaano.github.io)) - A blog about software engineering.
