@@ -1039,3 +1039,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Matthis Duarte](https://matthisduarte.com/) - A blog about marketing and communication.
 * [Juliano Boesel Mohr](http://www.juliaaano.com/) ([source](https://github.com/juliaaano/juliaaano.github.io)) - A blog about software engineering.
 * [Victor Caldas](http://www.victorcaldas.com/) ([source](https://github.com/vcaldas/vcaldas.github.io)) - Personal and academic website.
+* [Banter bloguje](https://blog.zvestov.cz/) ([source](https://github.com/banterCZ/blog/)) - Personal blog mostly about software engineering (in Czech) 
