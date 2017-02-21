@@ -1041,3 +1041,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Victor Caldas](http://www.victorcaldas.com/) ([source](https://github.com/vcaldas/vcaldas.github.io)) - Personal and academic website.
 * [Banter bloguje](https://blog.zvestov.cz/) ([source](https://github.com/banterCZ/blog/)) - Personal blog mostly about software engineering (in Czech) 
 * [Adi Fahmi](https://adifahmi.me/) ([source](https://github.com/AdiFahmi/AdiFahmi.github.io)) - Personal Site.
+* [Aditya Kushwaha](http://www.kushwaha.tech) ([source](https://github.com/adityaKushwaha/adityaKushwaha.github.io)) - Android Developer Blog.
