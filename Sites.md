@@ -61,7 +61,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Jim Myhrberg](http://jimeh.me/) ([source](https://github.com/jimeh/jimeh.github.io)) – Basic single-page personal website deployed using Github Pages.
 * [skim](http://skim.la/) ([source](http://sl4m.github.com/)) – Ruby, rails on windows environment.
 * [Zach Holman](http://zachholman.com/) ([source](https://github.com/holman/left)) – @holman blogs on Apple, Ruby, and startups. And bank robberies.
-* [Rich Grundy](https://www.richgrundy.com/) ([source](https://github.com/balinterdi/balinterdi.github.com)) – Personal blog of @RichGuk.
+* [Rich Grundy](https://www.richgrundy.com/) ([source](https://github.com/RichGuk/richguk.github.io)) – Personal blog of @RichGuk.
 * [Andrew Heiss](http://www.andrewheiss.com/) ([source](http://github.com/andrewheiss/ah-jekyll) / [Jekyll fork](http://github.com/andrewheiss/jekyll)) – Custom fork that allows for custom Ruby filters in /_lib/, making tag pages simple. Also has support for caching Pygments.Uses a rakefile for deploying and building..
 * [Ronin](http://ronin-ruby.github.com/) ([source](http://github.com/ronin-ruby/ronin-ruby.github.com/)) – Project website for Ronin, a Ruby platform for exploit development and security research.
 * [Kodfabrik Blog](http://io.kodfabrik.com/) ([source](http://github.com/azer/io.kodfabrik.com), [posts](http://github.com/azer/posts))
