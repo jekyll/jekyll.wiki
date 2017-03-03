@@ -1042,3 +1042,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Banter bloguje](https://blog.zvestov.cz/) ([source](https://github.com/banterCZ/blog/)) - Personal blog mostly about software engineering (in Czech) 
 * [Adi Fahmi](https://adifahmi.me/) ([source](https://github.com/AdiFahmi/AdiFahmi.github.io)) - Personal Site.
 * [Aditya Kushwaha](http://www.kushwaha.tech) ([source](https://github.com/adityaKushwaha/adityaKushwaha.github.io)) - Android Developer Blog.
+* [Duc A. Hoang](http://hoanganhduc.github.io/) ([source](https://github.com/hoanganhduc/jekyll-webpage-source)) - Personal Site.
