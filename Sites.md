@@ -1045,3 +1045,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Aditya Kushwaha](http://www.kushwaha.tech) ([source](https://github.com/adityaKushwaha/adityaKushwaha.github.io)) - Android Developer Blog.
 * [Duc A. Hoang](http://hoanganhduc.github.io/) ([source](https://github.com/hoanganhduc/jekyll-webpage-source)) - Personal and Academic Site.
 * [Webjeda](https://blog.webjeda.com) ([Source](https://github.com/sharu725/blog-v3)) - Jekyll Tutorials.
+* [Adit Deshpande](https://adeshpande3.github.io/) ([Source](https://github.com/adeshpande3/adeshpande3.github.io)) - Machine Learning Blog.
