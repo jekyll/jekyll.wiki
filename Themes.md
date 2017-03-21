@@ -132,3 +132,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Lagrange - ([source](https://github.com/LeNPaul/Lagrange), [demo](https://lenpaul.github.io/Lagrange/))
 * Forty - ([source](https://github.com/andrewbanchich/forty-jekyll-theme), [demo](https://andrewbanchich.github.io/forty-jekyll-theme/))
 * Photography - ([source](https://github.com/ramswaroop/photography), [demo](http://photography.ramswaroop.me))
+* Basically Basic - ([source](https://github.com/mmistakes/jekyll-theme-basically-basic), [demo](https://mmistakes.github.io/jekyll-theme-basically-basic/))
