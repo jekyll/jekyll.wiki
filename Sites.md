@@ -1050,3 +1050,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [bnhr](https://benhur07b.github.io) ([Source](https://github.com/benhur07b.github.io)) - Personal blog about FOSS, FOSS4G, Python, etc.
 * [grandprixstats.org](http://www.grandprixstats.org) ([Source](https://github.com/grand-prix-stats/grand-prix-stats.github.io)) - Formula 1® Programmatically Generated Statistics
 * [Chuck Masterson's Actual Blog](http://www.chuckmasterson.com) ([Source](https://github.com/chuckmasterson/chuckmasterson.github.io)) — Personal blog, with greatly customized CSS and threaded commenting via Staticman.
+* [krihsna](http://krihsna.github.io) ([source](https://github.com/krihsna/krihsna.github.io)) - my simple journal
