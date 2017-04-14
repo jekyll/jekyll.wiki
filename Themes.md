@@ -2,7 +2,7 @@ It's interesting to see what designs and features others have come up with. Link
 
 *New themes go at the end.*
 
-* Git-Wiki: Complete theme for wiki and documentation sites - ([source](https://github.com/Drassil/git-wiki)[demo](http://www.drassil.org/git-wiki/))
+* Git-Wiki: Complete theme for wiki and documentation sites - ([source](https://github.com/Drassil/git-wiki), [demo](http://www.drassil.org/git-wiki/))
 * Jalpc - ([source](https://github.com/Jack614/jalpc_jekyll_theme), [demo](http://www.jack003.com))
 * Pixyll - ([source](https://github.com/johnotander/pixyll), [demo](http://pixyll.com/))
 * Jekyll Metro - ([source](https://github.com/olakara/JekyllMetro), [demo](http://blog-olakara.rhcloud.com/))
