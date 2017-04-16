@@ -21,7 +21,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [PseudoWeb.Net](http://pseudoweb.net/) ([source](http://github.com/icco/pseudoweb))
 * [Tate Johnson](http://tatey.com/) ([source](http://github.com/tatey/tatey.com/))
 * [zegoggl.es](http://zegoggl.es) ([source](http://github.com/jberkel/zegoggl.es) / [Jekyll fork](http://github.com/jberkel/jekyll/)) – Based on Henrik’s [fork](http://github.com/henrik/jekyll) and [blog](http://henrik.nyh.se/).
-* [Uberobert](http://www.uberobert.com) ([source](https://github.com/rbirnie/uberobert.com)) – My blog, using twitter bootstrap.
+* [Uberobert](http://www.uberobert.com) ([source](htmatps://github.com/rbirnie/uberobert.com)) – My blog, using twitter bootstrap.
 * [ChenJun(Zhu8)’s Web](http://chenjun.com) ([source](https://github.com/zhu8/zhu8.github.io)) – Zhu8’s Website, using bootstrap & Themed with minimal with Mobile vision (中文用户可参考，已优化中文使用).
 * [Ewerton Nascimento](http://ewertonorg.github.io/)([source](https://github.com/ewertonorg/ewertonorg.github.io)) My regularly updated personal blog, talks, open source.
 * [Tom Ward](http://tomafro.net/) ([source](http://github.com/tomafro/tomafro.net)) – Fully featured blog using a Rakefile to generate index pages (of tags, years and months), custom tags to help display posts, and capistrano to publish.
@@ -813,7 +813,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [BSidesVienna](http://bsidesvienna.at/) ([source](https://github.com/BSidesVienna/bsidesvienna.github.io)) - Page about the BSidesVienna Security Conference
 * [FileHelpers Project](http://www.filehelpers.net/) ([source](https://github.com/MarcosMeli/FileHelpers/tree/gh-pages)) - FileHelpers Project Home Page
 * [Matt McCormick](http://mbmccormick.com) ([source](https://github.com/mbmccormick/mbmccormick.github.io))
-* [Blog · Diki Ananta](https://blog.dikiaap.id) ([source](https://github.com/dikiaap/dikiaap.github.io)) - A Blog site powered and builded by Jekyll and Mangan Theme.
+* [Blog · Diki Ananta](https://blog.dikiaap.id) ([source](https://github.com/dikiaap/dikiaap.github.io)) - A blog site powered and builded by Jekyll and Mangan Theme.
 * [Sebie.net](http://sebie.net) ([source](https://github.com/sebie/sebie.net)) - A personal website / belonging to sebie; a webdev, gamer and hacker.
 * [{ Personal }](http://panossakkos.github.io) ([source](https://github.com/PanosSakkos/personal-jekyll-theme)) - A truly personal website and blog. Fork of Timeline (which is a mashup of Agency and Grayscale).
 * [Beegit's Blog](http://blog.beegit.com) ([source](https://github.com/beegit/beegit.github.io)) - A Jekyll powered blog about Markdown best practices, content strategy  and content marketing.
@@ -939,7 +939,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Diney Wankhede](http://www.dineywankhede.com/) ([source](https://github.com/dineyw23/dineyw23.github.io)) - Diney's Personal Website 
 * [Daniel Knöll](http://danielknoell.de/)([source](https://github.com/Danny4927/danny4927.github.io)) - Personal Website and little Tech Blog
 * [Tyler McCraw](http://w3bshark.com/) ([source](http://github.com/TylerMcCraw/tylermccraw.github.io)) - Personal Blog on Android Development
-* [Mangan](https://mangan.dikiaap.id) ([source](https://github.com/dikiaap/mangan)) - Mangan is simple theme for Geek.
+* [Mangan](https://mangan.dikiaap.id) ([source](https://github.com/dikiaap/mangan)) - Mangan is simple theme for Geeks.
 * [Ali Haddadkar](http://haddadkar.me) ([source](https://github.com/alihaddadkar/haddadkar.me)) - Personal Website and Blog.
 * [Bitcoin Manchester](http://www.bitcoinmanchester.org.uk/) ([source](https://github.com/bitcoinmanchester/bitcoinmanchester.github.io)) - Bitcoin / cryptocurrency meetup in Manchester, UK
 * [Jason Hee](http://jasonhee.com) ([source](https://github.com/jasonheecs/jasonheecs.github.io)) - Personal website and portfolio
