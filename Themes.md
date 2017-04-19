@@ -10,7 +10,7 @@ It's interesting to see what designs and features others have come up with. Link
 * Leap Day - ([source](https://github.com/mattgraham/Leap-Day), [demo](http://mattgraham.github.com/leapday))
 * Freelancer - ([source](https://github.com/jeromelachaud/freelancer-theme), [demo](http://jeromelachaud.github.io/freelancer-theme/))
 * HMFAYSAL Notepad Theme - ([source](https://github.com/hmfaysal/Notepad), [demo](http://hmfaysal.me/Notepad/))
-* Panxw's Blog - Simple&elegant theme - (简约,实用) - ([source](https://github.com/panxw/panxw.github.com), [demo](https://www.panxw.com))
+* Panxw's Blog - Simple&elegant(简约,实用) theme! - ([source](https://github.com/panxw/panxw.github.com), [demo](https://www.panxw.com))
 * Bitwiser - ([source](https://github.com/brijeshb42/bitwiser), [demo](http://bitwiser.in/bitwiser/demo.html))
 * White Paper - ([source](https://github.com/vinitkumar/white-paper), [demo](http://vinitkumar.me/white-paper/))
 * Jalpc-A - ([source](https://github.com/Jack614/Jalpc-A), [demo](http://angular.jack003.com))
