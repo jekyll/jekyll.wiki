@@ -9,6 +9,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Personal blog](http://vrepin.org) ([source](https://github.com/vitalyrepin/vrepinblog)) - DISQUS integration, Facebook OpenGraph settings, txt2tags plugin in action, extensive tagging, google sitemap; based on [Lanyon theme](http://lanyon.getpoole.com/) from the [pool project](https://github.com/poole/poole)
 * [Development Seed](http://developmentseed.org/) ([source](http://developmentseed.org/blog/2011/09/09/jekyll-github-pages/))
 * [Panxw's personal blog](https://www.panxw.com/) ([source](https://github.com/panxw/panxw.github.com)) – Blog built by Jekyll (Chinese, 中文).
+**hello word**
 * [Zhijun Kang](http://robotkang.cc/) ([source](https://github.com/MengZheK/kangblog.github.io)) - China. This is a simple and beautiful blog. Enjoy It.
 * [Rails Developer London](http://www.jackkinsella.ie/) ([source](https://github.com/jackkinsella/Personal-Site-of-Jack-Kinsella)) – Heroku ready and search engine optimised portfolio site and blog of Jack Kinsella.
 * [Tagaholic](http://tagaholic.me/) ([source](http://github.com/cldwalker/cldwalker.github.com)) – Machine tags and js are used to organize posts and calculate related posts.
