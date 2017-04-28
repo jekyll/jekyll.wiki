@@ -1053,3 +1053,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Chuck Masterson's Actual Blog](http://www.chuckmasterson.com) ([Source](https://github.com/chuckmasterson/chuckmasterson.github.io)) — Personal blog, with greatly customized CSS and threaded commenting via Staticman.
 * [krihsna](http://krihsna.github.io) ([source](https://github.com/krihsna/krihsna.github.io)) - my simple journal
 * [Aevyz's Project Hub](https://aevyz.github.io) ([source](https://github.com/Aevyz/aevyz.github.io)) - Personal blog focussing on Jekyll coding. 
+* [Diego S.C.](https://diegosc.com) ([source](https://github.com/diegosozua/diegosozua.github.io)) - My personal blog about programming, music, drawing.
