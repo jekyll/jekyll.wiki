@@ -1054,3 +1054,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [krihsna](http://krihsna.github.io) ([source](https://github.com/krihsna/krihsna.github.io)) - my simple journal
 * [Aevyz's Project Hub](https://aevyz.github.io) ([source](https://github.com/Aevyz/aevyz.github.io)) - Personal blog focussing on Jekyll coding. 
 * [Diego S.C.](https://diegosc.com) ([source](https://github.com/diegosozua/diegosozua.github.io)) - My personal blog about programming, music, drawing.
+* [The Flow of Language](http://derek.com.ua) ([source](https://github.com/derekkedziora/derekkedziora.github.io)) - My personal blog and a mini CMS for lesson plans 
