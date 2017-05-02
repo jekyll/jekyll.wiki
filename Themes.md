@@ -136,3 +136,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Photography - ([source](https://github.com/ramswaroop/photography), [demo](http://photography.ramswaroop.me))
 * Basically Basic - ([source](https://github.com/mmistakes/jekyll-theme-basically-basic), [demo](https://mmistakes.github.io/jekyll-theme-basically-basic/))
 * Tale - ([source](https://github.com/chesterhow/tale), [demo](http://chesterhow.github.io/tale))
+* Millennial - ([source](https://github.com/LeNPaul/Millennial), [demo](https://lenpaul.github.io/Millennial/))
