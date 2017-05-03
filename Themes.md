@@ -137,3 +137,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Basically Basic - ([source](https://github.com/mmistakes/jekyll-theme-basically-basic), [demo](https://mmistakes.github.io/jekyll-theme-basically-basic/))
 * Tale - ([source](https://github.com/chesterhow/tale), [demo](http://chesterhow.github.io/tale))
 * Millennial - ([source](https://github.com/LeNPaul/Millennial), [demo](https://lenpaul.github.io/Millennial/))
+* Doc Theme - Bootstrap based documentation theme ([source](https://github.com/aksakalli/jekyll-doc-theme), [demo](https://aksakalli.github.io/jekyll-doc-theme/))
