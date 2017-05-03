@@ -1056,3 +1056,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Diego S.C.](https://diegosc.com) ([source](https://github.com/diegosozua/diegosozua.github.io)) - My personal blog about programming, music, drawing.
 * [The Flow of Language](http://derek.com.ua) ([source](https://github.com/derekkedziora/derekkedziora.github.io)) - My personal blog and a mini CMS for lesson plans 
 * [Niels Oeltjen](http://nielsoeltjen.com/) ([source](https://github.com/Elbone/nielsoeltjen)) — Australian Artist and Digital Maker
+* [飲冰](http://facaiy.github.io/) ([source](https://github.com/facaiy/facaiy.github.io)) - 专注于机器学习的中文博客 (Chinese blog about machine learning)
