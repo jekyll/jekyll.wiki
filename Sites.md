@@ -1058,3 +1058,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Niels Oeltjen](http://nielsoeltjen.com/) ([source](https://github.com/Elbone/nielsoeltjen)) — Australian Artist and Digital Maker
 * [飲冰](http://facaiy.github.io/) ([source](https://github.com/facaiy/facaiy.github.io)) - 专注于机器学习的中文博客 (Chinese blog about machine learning)
 * [Bookoid](https://saurabhthorat.github.io/bookoid/) ([source](https://github.com/saurabhthorat/bookoid)) - Android app website
+* [ThemeJekyll](https://themejekyll.github.io/) ([source](https://github.com/ThemeJekyll/themejekyll.github.io)) - Search and find free, open source Jekyll themes.
