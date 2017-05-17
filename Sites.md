@@ -1061,3 +1061,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [ThemeJekyll](https://themejekyll.github.io/) ([source](https://github.com/ThemeJekyll/themejekyll.github.io)) - Search and find free, open source Jekyll themes.
 * [Paul's Portfolio](https://lenpaul.github.io/) ([source](https://github.com/LeNPaul/LeNPaul.github.io)) - My personal portfolio built from the ground up, powered by Jekyll
 * [Mingjie Jiang's Blog](https://www.mingjie.info/) ([source](https://github.com/mj66/blog)) - A web developer, an immigrant, a student, a writer.
+* [Jekyll Skeleton](https://marcanuy.github.io/jekyll-skeleton/) ([source](https://github.com/marcanuy/jekyll-skeleton)) - A skeleton of a multilingual site (based in data files) to start new websites with Bootstrap 4 included.
