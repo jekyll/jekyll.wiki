@@ -138,3 +138,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Tale - ([source](https://github.com/chesterhow/tale), [demo](http://chesterhow.github.io/tale))
 * Millennial - ([source](https://github.com/LeNPaul/Millennial), [demo](https://lenpaul.github.io/Millennial/))
 * Doc Theme - Bootstrap based documentation theme ([source](https://github.com/aksakalli/jekyll-doc-theme), [demo](https://aksakalli.github.io/jekyll-doc-theme/))
+* Cayman Blog Theme - Clean, Responsive Blogging Theme, with simple SEO features ([source](https://github.com/lorepirri/cayman-blog), [demo](https://lorepirri.github.io/cayman-blog/))
