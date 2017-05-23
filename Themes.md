@@ -139,4 +139,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Millennial - ([source](https://github.com/LeNPaul/Millennial), [demo](https://lenpaul.github.io/Millennial/))
 * Doc Theme - Bootstrap based documentation theme ([source](https://github.com/aksakalli/jekyll-doc-theme), [demo](https://aksakalli.github.io/jekyll-doc-theme/))
 * Cayman Blog Theme - Clean, Responsive Blogging Theme, with simple SEO features ([source](https://github.com/lorepirri/cayman-blog), [demo](https://lorepirri.github.io/cayman-blog/))
-* Portfolio Jekyll THeme - ([source](https://github.com/LeNPaul/portfolio-jekyll-theme), [demo](https://lenpaul.github.io/portfolio-jekyll-theme/))
+* Portfolio Jekyll Theme - ([source](https://github.com/LeNPaul/portfolio-jekyll-theme), [demo](https://lenpaul.github.io/portfolio-jekyll-theme/))
