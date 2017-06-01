@@ -86,7 +86,6 @@ It's interesting to see what designs and features others have come up with. Link
 * Documentation theme for Jekyll - ([source](https://github.com/tomjohnson1492/documentation-theme-jekyll), [demo](http://idratherbewriting.com/documentation-theme-jekyll/))
 * Mailbox - ([source](https://github.com/JekyllWriter/blog), [demo](http://blog.jekyllwriter.com/))
 * Jekyll Clean Dark - ([source](https://github.com/streetturtle/jekyll-clean-dark), [demo](http://pavelmakhov.com/jekyll-clean-dark/))
-* Writer's Blog - A Minimalist Writing Blog - ([source](https://github.com/erictreacy/blog.erictreacy.github.io), [demo](https://blog.erictreacy.me/))
 * jekyll-bootstrap-blog - ([source](https://github.com/waylau/jekyll-bootstrap-blog), [demo](http://www.waylau.com/))
 * Jekyll Material - ([source](https://github.com/christoga/jekyll-material)), ([demo](http://christo.ga/jekyll-material))
 * Evento - ([source](https://github.com/boyney123/evento), [demo](http://www.evento.davidboyne.co.uk))
@@ -142,3 +141,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Cayman Blog Theme - Clean, Responsive Blogging Theme, with simple SEO features ([source](https://github.com/lorepirri/cayman-blog), [demo](https://lorepirri.github.io/cayman-blog/))
 * Portfolio Jekyll Theme - ([source](https://github.com/LeNPaul/portfolio-jekyll-theme), [demo](https://lenpaul.github.io/portfolio-jekyll-theme/))
 * Simple Texture - Responsive simple texture styled Jekyll theme ([source](https://github.com/yizeng/jekyll-theme-simple-texture), [demo](https://yizeng.github.io/jekyll-theme-simple-texture/))
+* Writer's Blog - A Minimalist Writing Blog - ([source](https://github.com/erictreacy/blog.erictreacy.github.io), [demo](https://blog.erictreacy.me/))
