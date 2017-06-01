@@ -1065,3 +1065,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Fowlie's blog](https://fowlie.github.io) ([source](https://github.com/fowlie/fowlie.github.io)) - My personal blog about programming and music.
 * [Food Oasis LA](https://foodoasis.la/) ([source](https://github.com/foodoasisla/foodoasis.la)) - Food Oasis LA (FOLA) shows you the best places to find healthy food in Los Angeles. It's built by volunteers at Hack for LA, the official Los Angeles chapter of Code for America.
 * [Prashant's personal blog/timeline](https://imprashant.com/) ([source](https://github.com/x0v/x0v.github.io)) - a Machine Learning Engineer | Backend Developer.
+* [Andy Davies](http://andydavi.es/) ([source](https://github.com/andavies/andavies.github.io/)) - Personal blog/portfolio - freelance web developer.
