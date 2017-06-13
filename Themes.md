@@ -143,3 +143,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Simple Texture - Responsive simple texture styled Jekyll theme ([source](https://github.com/yizeng/jekyll-theme-simple-texture), [demo](https://yizeng.github.io/jekyll-theme-simple-texture/))
 * Writer's Blog - A Minimalist Writing Blog - ([source](https://github.com/erictreacy/blog.erictreacy.github.io), [demo](https://blog.erictreacy.me/))
 * Hydejack - A pretentious two-column Jekyll theme - ([source](https://github.com/qwtel/hydejack), [demo](https://qwtel.com/hydejack/))
+* Jekyll Theme MDUI - 🎨A Jekyll theme based on MDUI- ([source](https://github.com/KeJunMao/jekyll-theme-mdui), [demo](https://blog.kejun.space))
