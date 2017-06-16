@@ -144,3 +144,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Writer's Blog - A Minimalist Writing Blog - ([source](https://github.com/erictreacy/blog.erictreacy.github.io), [demo](https://blog.erictreacy.me/))
 * Hydejack - A pretentious two-column Jekyll theme - ([source](https://github.com/qwtel/hydejack), [demo](https://qwtel.com/hydejack/))
 * Jekyll Theme MDUI - 🎨A Jekyll theme based on MDUI- ([source](https://github.com/KeJunMao/jekyll-theme-mdui), [demo](https://blog.kejun.space))
+* MaterialDocs - A material two-column Jekyll theme designed for documentation websites. - ([source](https://github.com/chromatical/jekyll-materialdocs), [demo](https://chromatical.github.io/jekyll-materialdocs/))
