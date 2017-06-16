@@ -147,3 +147,4 @@ It's interesting to see what designs and features others have come up with. Link
 * MaterialDocs - A material two-column Jekyll theme designed for documentation websites. - ([source](https://github.com/chromatical/jekyll-materialdocs), [demo](https://chromatical.github.io/jekyll-materialdocs/))
 * Darcli - ([source](https://github.com/gjuniioor/darcli), [demo](https://gjuniioor.github.io/darcli/))
 * Clyell - ([source](https://github.com/gjuniioor/clyell), [demo](https://gjuniioor.github.io/clyell/))
+* Jekyll Timeline - ([source](https://github.com/lukas-h/jekyll-timeline), [demo](http://himsel.me/jekyll-timeline/))
