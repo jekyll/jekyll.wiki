@@ -148,3 +148,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Darcli - ([source](https://github.com/gjuniioor/darcli), [demo](https://gjuniioor.github.io/darcli/))
 * Clyell - ([source](https://github.com/gjuniioor/clyell), [demo](https://gjuniioor.github.io/clyell/))
 * Jekyll Timeline - ([source](https://github.com/lukas-h/jekyll-timeline), [demo](http://himsel.me/jekyll-timeline/))
+* Minimal Theme, a fork from @orderedlist's static theme - ([source](https://github.com/bryanculver/minimal-jekyll), [demo](https://bryanculver.com/minimal-jekyll/))
