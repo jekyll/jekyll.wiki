@@ -1068,4 +1068,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Andy Davies](http://andydavi.es/) ([source](https://github.com/andavies/andavies.github.io/)) - Personal blog/portfolio - freelance web developer.
 * [Andor Polgar's photolog](http://andor.cool/) ([source](https://github.com/andormade/andor.cool)) - A personal photoblog.
 * [Official website of Lightrains Tech](https://lightrains.com "Blockchain Consulting Company") ([source](https://github.com/lightrainstech/website.source)) - Blockchain Consulting Company 
-* [Irfan Fadilah's Blog](http://blog.irfanfadilah.com/") ([source](https://github.com/irfanfadilah/irfanfadilah.github.io)) - Irfan Fadilah's personal blog about IT related things.
+* [Irfan Fadilah's Blog](http://blog.irfanfadilah.com/) ([source](https://github.com/irfanfadilah/irfanfadilah.github.io)) - Irfan Fadilah's personal blog about IT related things.
