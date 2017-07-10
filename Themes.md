@@ -150,3 +150,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Jekyll Timeline - ([source](https://github.com/lukas-h/jekyll-timeline), [demo](http://himsel.me/jekyll-timeline/))
 * Minimal Theme, a fork from @orderedlist's static theme - ([source](https://github.com/bryanculver/minimal-jekyll), [demo](https://bryanculver.com/minimal-jekyll/))
 * Xian - a simple two-column theme dedicated to writing(两栏简单) - ([source](https://github.com/KrisYu/Xian), [demo](http://krisyu.github.io))
+* Conscious sedation - An effectual yet sparse theme - ([source](https://github.com/LavenderGrey/jekyll-theme-conscious-sedation), [demo](https://jekyll-theme-conscious-sedation.netlify.com/))
