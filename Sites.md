@@ -1071,3 +1071,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Irfan Fadilah's Blog](http://blog.irfanfadilah.com/) ([source](https://github.com/irfanfadilah/irfanfadilah.github.io)) - Irfan Fadilah's personal blog about IT related things.
 * [Brett Stevenson](https://brettstevenson.me) ([source](https://github.com/jonsn0w/jonsn0w.github.io)) - a personal website and blog for a developer/designer.
 * [Alireza Aghamohammadi](http://aaghamohammadi.ir) ([source](https://github.com/aaghamohammadi/aaghamohammadi.github.io)) - Personal website about life, food and technology in Persian (Farsi).
+* [Cedro Gropello](http://cedrogropello.com/) ([source](https://github.com/tommaso-negri/cedro-gropello))
