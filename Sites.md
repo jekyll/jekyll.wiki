@@ -1074,3 +1074,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Cedro Gropello](http://cedrogropello.com/) ([source](https://github.com/tommaso-negri/cedro-gropello)) - Website of an Italian beauty center
 * [Andrey Glauzer](https://andreyglauzer.com) ([source](https://github.com/andreyglauzer/andreyglauzer.github.io)) - A personal blog
 * [Gonzalo Ziadi](https://www.windespair.com) ([source](https://github.com/GonzaloZiadi/windespair)) - A personal blog
+* [Multiplicidad Digital](http://amireynoso.github.io/multiplicidad) ([source](https://github.com/amireynoso/multiplicidad)) - Ami Reynoso's graduation thesis project about web development. Uses custom responsive theme, integrates Disqus, and custom page types.
