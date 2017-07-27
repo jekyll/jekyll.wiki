@@ -1073,3 +1073,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Alireza Aghamohammadi](http://aaghamohammadi.ir) ([source](https://github.com/aaghamohammadi/aaghamohammadi.github.io)) - Personal website about life, food and technology in Persian (Farsi).
 * [Cedro Gropello](http://cedrogropello.com/) ([source](https://github.com/tommaso-negri/cedro-gropello)) - Website of an Italian beauty center
 * [Andrey Glauzer](https://andreyglauzer.com) ([source](https://github.com/andreyglauzer/andreyglauzer.github.io)) - A personal blog
+* [Gonzalo Ziadi](https://www.windespair.com) ([source](https://github.com/GonzaloZiadi/windespair)) - A personal blog
