@@ -1076,3 +1076,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Gonzalo Ziadi](https://www.windespair.com) ([source](https://github.com/GonzaloZiadi/windespair)) - A personal blog
 * [Multiplicidad Digital](http://amireynoso.github.io/multiplicidad) ([source](https://github.com/amireynoso/multiplicidad)) - Ami Reynoso's graduation project about web development (in Spanish). Uses custom responsive theme, integrates Disqus, and custom page types.
 * [MLOwl](http://www.mlowl.com) ([source](https://github.com/batzner/batzner.github.io)) Blog about ML, Data Science and other buzzwords
+* [Ajit Kumar's Webpage](https://krajit.github.io/) ([Source](https://github.com/krajit/krajit.github.io)) A simple academic webpage based on [hyde](https://github.com/poole/hyde) template.
