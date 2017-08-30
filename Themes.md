@@ -114,7 +114,7 @@ It's interesting to see what designs and features others have come up with. Link
 * jekyllDecent - Clean, elegant HTML5 blog theme  ([source](https://github.com/jwillmer/jekyllDecent), [demo](http://jwillmer.de))
 * Jekyll-Mono - ([source](https://github.com/AkshayAgarwal007/Jekyll-Mono), [demo](http://akshayagarwal007.github.io/Jekyll-Mono/))
 * Ink - A minimalistic theme for Jekyll ([source](http://github.com/thinker3197/ink), [demo](http://thinker3197.github.io/ink))
-* Millennial - Landing page big button theme ([source](https://github.com/henriqueeliass/fundamental.github.io), [demo] (http://millennial.com.br)) 
+* Millennial - Landing page big button theme ([source](https://github.com/henriqueeliass/fundamental.github.io), [demo] (http://millennial.com.br) 
 * Violet - Minimal Home Page ([source](https://github.com/sergiokopplin/violet), [demo](https://koppl.in/violet/))
 * Labrador - Single page with blog ([source](https://github.com/donini/labrador-jekyll-theme), [demo](http://donini.me))
 * Jackal - Yet another minimal theme. ([source](https://github.com/clenemt/jackal), [demo](https://clenemt.github.io/jackal/))
