@@ -1078,3 +1078,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [MLOwl](http://www.mlowl.com) ([source](https://github.com/batzner/batzner.github.io)) Blog about ML, Data Science and other buzzwords
 * [Ajit Kumar's Webpage](https://krajit.github.io/) ([Source](https://github.com/krajit/krajit.github.io)) A simple academic webpage based on [hyde](https://github.com/poole/hyde) template.
 * [Theo Kalfas - teolandon](http://teolandon.com/) ([source](https://github.com/teolandon/teolandon.github.io/)) - Personal website/blog.
+* [Ganessh Kumar](https://ganesshkumar.com/) ([source](https://github.com/ganesshkumar/ganesshkumar.github.io/)) - A personal website
