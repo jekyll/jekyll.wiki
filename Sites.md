@@ -1023,7 +1023,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Synthetase's World of Nerd](http://syntheta.se) personal blog, source [here](https://github.com/StaphSynth/StaphSynth.github.io). Site implements tagging and DISQUS integration. Also uses Jekyll-sitemap and Jekyll-SEO.
 * [OkGNow](http://okgnow.com.br/)([source here](https://github.com/OkGNow/okgnow.github.io)) - A Brazilian Google fan blog, Site implements tagging, multiuser and DISQUS integration. Also uses Jekyll-sitemap, Jekyll-SEO and Bitwiser Material Theme.
 * [jCanvas](http://projects.calebevans.me/jcanvas/) ([source](https://github.com/caleb531/jcanvas-website)) - The official website of jCanvas, the jQuery canvas library. Site implements collections for documentation, Jekyll-SEO, Jekyll-Sitemap. Theme is completely custom.
-* [Yateendra Sahu ] (http://yateendra.net) ([source](https://github.com/yateendra/yateendra.github.io)) - Personal blog
+* [Yateendra Sahu](http://yateender.com) ([source](https://yateendra.github.io)) - Personal blog
 * [Is the Holocaust Real? Unfortunately, yes.](http://www.istheholocaustreal.com) - A strike back at Holocaust deniers and hate sites.
 * [Yarn](https://yarnpkg.com/)([source](https://github.com/yarnpkg/website)) - A next generation package management tool for JavaScript developers from Facebook, Exponent, Google, and Tilde.
 * [ShareX](https://getsharex.com) ([source](https://github.com/ShareX/sharex.github.io)) - ShareX is a free and open source program that lets you capture or record any area of your screen and share it with a single press of a key.
