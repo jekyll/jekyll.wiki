@@ -1079,3 +1079,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Ajit Kumar's Webpage](https://krajit.github.io/) ([Source](https://github.com/krajit/krajit.github.io)) A simple academic webpage based on [hyde](https://github.com/poole/hyde) template.
 * [Theo Kalfas - teolandon](http://teolandon.com/) ([source](https://github.com/teolandon/teolandon.github.io/)) - Personal website/blog.
 * [Ganessh Kumar](https://ganesshkumar.com/) ([source](https://github.com/ganesshkumar/ganesshkumar.github.io/)) - A personal website
+* [AdHawk](https://www.tryadhawk.com) ([source](https://github.com/adHawk/adhawk-website)) - A marketing website for AdHawk who builds software to help businesses automate their Google AdWords and Facebook Advertising
