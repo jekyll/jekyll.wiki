@@ -153,3 +153,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Conscious sedation - An effectual yet sparse theme - ([source](https://github.com/LavenderGrey/jekyll-theme-conscious-sedation), [demo](https://jekyll-theme-conscious-sedation.netlify.com/))
 * mehdix-rtl - A right-to-left theme for Jekyll with Jalali support - ([source](https://github.com/mehdisadeghi/jekyll-theme-mehdix-rtl), [demo](http://mehdix.ir))
 * Feather - A minimal Jekyll theme ([source](https://github.com/taylorbryant/feather), [demo](http://taylorbryant.blog/feather))
+* Friday Theme - a Bootstrap 4 portfolio and blog theme ([source](https://github.com/sfreytag/friday-theme), [demo](http://www.freytag.org.uk)
