@@ -324,7 +324,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Ted Serbinski](http://tedserbinski.com/) ([source](https://github.com/tedserbinski/www)) – Personal website of an entrepreneur & open source hacker turned early stage VC living in Detroit.
 * [Denny’s Blog](http://denny2trasy.github.com/) ([source](http://github.com/denny2trasy/denny2trasy.github.com/tree/source)) – My personal blog about Ruby,Study and Life
 * [Rodrigo Lazoti’s Blog](http://rodrigolazoti.com.br) ([source](https://github.com/rlazoti/rlazoti.github.com)) – Blog about programming languages (Java, Scala, Ruby, Obj-C and JS), software development and technology.
-* [GLFW](http://www.glfw.org/) ([source](https://github.com/elmindreda/glfw.www)) – Project site
+* [GLFW](http://www.glfw.org/) ([source](https://github.com/glfw/website)) – Project site
 * [Lost In Permutation](http://jacob.jkrall.net/) ([source](https://github.com/krallja/krallja.github.com)) – Jacob Krall’s blog with retro Mac OS theme
 * [Anup Jadhav’s Blog](http://anupjadhav.com/) ([source](https://github.com/anupj/anupj.github.com/)) – Personal blog about Force.com, programming, and Cloud Computing
 * [Dereck Curry’s Blog](http://thedereck.github.com/) ([source](https://github.com/thedereck/thedereck.github.com)) – Personal blog
