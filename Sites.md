@@ -1081,3 +1081,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Ganessh Kumar](https://ganesshkumar.com/) ([source](https://github.com/ganesshkumar/ganesshkumar.github.io/)) - A personal website
 * [AdHawk](https://www.tryadhawk.com) ([source](https://github.com/adHawk/adhawk-website)) - A marketing website for AdHawk who builds software to help businesses automate their Google AdWords and Facebook Advertising
 * [Matt Grey](https://www.himatt.com) ([source](https://github.com/MattGreyDesign/himatt.com)) - Personal portfolio and font selling platform for a UX designer
+* [Viacheslav Avsenev Software Developer and Engineer](http://vavstech.com/) ([source](https://github.com/snmslavk/snmslavk.github.io)) - Personal website with portfolio and links to related resources
