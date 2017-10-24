@@ -154,4 +154,4 @@ It's interesting to see what designs and features others have come up with. Link
 * mehdix-rtl - A right-to-left theme for Jekyll with Jalali support - ([source](https://github.com/mehdisadeghi/jekyll-theme-mehdix-rtl), [demo](http://mehdix.ir))
 * Feather - A minimal Jekyll theme ([source](https://github.com/taylorbryant/feather), [demo](http://taylorbryant.blog/feather))
 * Friday Theme - a Bootstrap 4 portfolio and blog theme ([source](https://github.com/sfreytag/friday-theme), [demo](http://www.freytag.org.uk))
-* DeepIdea web presentations - fast any easy way to create presentation ([source](https://github.com/deepidea/web-presentation), [demo](https://deepidea.github.io/web-presentation/))
+* DeepIdea web presentations - fast any easy way to create presentation ([source](https://github.com/deepidea/web-presentation), [demo](https://deepidea.github.io/web-presentation/), [another demo](https://deepidea.github.io/brisk-table/))
