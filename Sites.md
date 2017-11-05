@@ -1083,3 +1083,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Matt Grey](https://www.himatt.com) ([source](https://github.com/MattGreyDesign/himatt.com)) - Personal portfolio and font selling platform for a UX designer
 * [Viacheslav Avsenev Software Developer and Engineer](http://vavstech.com/) ([source](https://github.com/snmslavk/snmslavk.github.io)) - Personal website with portfolio and links to related resources
 * [Hossein Karami](https://hosseinkarami.com/) ([source](https://github.com/HosseinKarami/HosseinKarami.github.io)) - Personal portfolio
+* [Triangle Fraternity at Michigan Technological University](https://trianglefraternitymtu.github.io/) ([source](https://github.com/trianglefraternitymtu/trianglefraternitymtu.github.io)) - Website for a college fraternity.
