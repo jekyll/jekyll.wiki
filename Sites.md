@@ -8,8 +8,6 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Paperplanes](http://www.paperplanes.de/) ([source](http://github.com/roidrage/paperplanes/) / [Jekyll fork](http://github.com/roidrage/jekyll/))
 * [Personal blog](http://vrepin.org) ([source](https://github.com/vitalyrepin/vrepinblog)) - DISQUS integration, Facebook OpenGraph settings, txt2tags plugin in action, extensive tagging, google sitemap; based on [Lanyon theme](http://lanyon.getpoole.com/) from the [pool project](https://github.com/poole/poole)
 * [Development Seed](http://developmentseed.org/) ([source](http://developmentseed.org/blog/2011/09/09/jekyll-github-pages/))
-* [Panxw's personal blog](https://www.panxw.com/) ([source](https://github.com/panxw/panxw.github.com)) – Blog built by Jekyll (Chinese, 中文).
-**hello word**
 * [Zhijun Kang](http://robotkang.cc/) ([source](https://github.com/MengZheK/kangblog.github.io)) - China. This is a simple and beautiful blog. Enjoy It.
 * [Rails Developer London](http://www.jackkinsella.ie/) ([source](https://github.com/jackkinsella/Personal-Site-of-Jack-Kinsella)) – Heroku ready and search engine optimised portfolio site and blog of Jack Kinsella.
 * [Tagaholic](http://tagaholic.me/) ([source](http://github.com/cldwalker/cldwalker.github.com)) – Machine tags and js are used to organize posts and calculate related posts.
@@ -964,6 +962,8 @@ It’s interesting to see what designs and features others have come up with. Li
 * [LionNet Maciej Lew](http://lion.net.pl) ([source](https://github.com/maciejlew/maciejlew.github.io)) - Personal blog about software development, especially lan management systems for internet service providers
 * [Shekhar Prasad Rajak](http://shekharrajak.github.io/) ([source](https://github.com/Shekharrajak/shekharrajak.github.io)) - Personal blog for GSoC 
 * [Little Fox](https://fluffy.es/) ([source](https://github.com/cupnoodle/blog)) - Personal blog with drawings, foxes and codes.
+* [Panxw's personal blog](https://www.panxw.com/) ([source](https://github.com/panxw/panxw.github.com)) – Blog built by Jekyll (Chinese).
+**hello word**
 * [Electric Book Workflow](http://electricbookworks.github.io/electric-book-workflow/) ([source](https://github.com/electricbookworks/electric-book-workflow)) - Professional book-production toolchain
 * [Mig Salazar](http://migsalazar.com) ([source](https://github.com/migsalazar/migsalazar.github.io)) - Debugging stories, coding, hacking and a little sarcasm.
 * [Alain Pellaux](http://alain.info) ([source](https://github.com/gallib/gallib.github.io)) - Personal homepage
