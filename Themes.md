@@ -156,3 +156,4 @@ It's interesting to see what designs and features others have come up with. Link
 * Feather - A minimal Jekyll theme ([source](https://github.com/taylorbryant/feather), [demo](http://taylorbryant.blog/feather))
 * Friday Theme - a Bootstrap 4 portfolio and blog theme ([source](https://github.com/sfreytag/friday-theme), [demo](http://www.freytag.org.uk))
 * DeepIdea web presentations - fast and easy way to create web presentation ([source](https://github.com/deepidea/web-presentation), [demo](https://deepidea.github.io/web-presentation/), [another demo](https://deepidea.github.io/brisk-table/))
+* Jekyll Lens - A Jekyll theme for photographers and photobloggers. ([source](https://github.com/ElasticDesigns/jekyll-lens "Lens for Jekyll"), [demo](https://elasticdesigns.github.io/jekyll-lens/))
