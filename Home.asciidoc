@@ -1,7 +1,5 @@
-Welcome to the jekyll wiki!!
-
-== Quick Links ==
 
 * https://github.com/jekyll/jekyll/wiki/sites[Sites]
 * https://github.com/jekyll/jekyll/wiki/Themes[Themes]
 
+Official documentation lives on https://jekyllrb.com[https://jekyllrb.com]
