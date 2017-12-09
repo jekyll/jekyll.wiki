@@ -1087,3 +1087,4 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Milkleaks](http://milkleaks.ru/) ([source](https://github.com/sasha-travkina/blog)) - Personal blog about games, films, books, web and other.
 * [Brandon Skerritt](https://brandonskerritt.github.io/) ([source](https://github.com/brandonskerritt/brandonskerritt.github.io)) - Blog about AI and Maths. Sometimes personal blog posts.
 * [Louis Rassaby](http://rassaby.com/) ([source](https://github.com/lrassaby/lrassaby.github.io)) - Personal blog and portfolio with masonry layout.
+* [tekkie](https://tekkie.flashbit.net/) ([source](https://github.com/ain/tekkie.flashbit.net)) - Technology blog of Ain Tohvri, CTO at Savings United, international network of digital coupon marketplaces.
