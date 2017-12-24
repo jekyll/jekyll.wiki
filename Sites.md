@@ -347,7 +347,7 @@ It’s interesting to see what designs and features others have come up with. Li
 * [Akash Kothawale](http://decached.com/) ([source](https://github.com/decached/decached.github.io)) – Personal website.
 * [David Ketcheson’s lab notebook](http://davidketcheson.info/) ([source](https://github.com/ketch/labnotebook)) – Open science notebook and blog of an applied mathematician.
 * [Pradeep Nayak](http://pradeepnayak.in/) ([source](https://github.com/pradeep1288/pradeep1288.github.com)) – Personal Website
-* [Christian Fei](http://christian-fei.com/) ([source](https://github.com/christian-fei/christian-fei.github.com)) – Portfolio, and personal design and tutorials blog
+* [Christian Fei](https://christianfei.com/) ([source](https://github.com/christian-fei/christian-fei.github.io)) – Portfolio, and personal design and tutorials blog
 * [Andrew Wolfe](http://awolfe76.github.io/) ([source](https://github.com/awolfe76/awolfe76.github.com)) – Personal Blog
 * [Wonderyl’s blog](http://wonderyl.github.io/) ([source](https://github.com/wonderyl/wonderyl.github.com)) – Personal Blog
 * [Gosha Arinich](http://goshakkk.name) ([source](https://github.com/goshakkk/goshakkk.github.io)) – Personal Website
