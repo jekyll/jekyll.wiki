@@ -1,6 +1,7 @@
-It’s interesting to see what designs and features others have come up with. Link to Jekyll-powered blogs and other sites here. Enter your site with a link to the source of the blog, or it will be removed. This page is about learning from the source of others’ blogs.
+It’s interesting to see what designs and features others have come up with. These are links to Jekyll-powered blogs and sites. This page is about learning from the source of others’ blogs.
 
-*New entries go at the end, and sites without sources will be removed.*
+This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](https://talk.jekyllrb.com/t/jekyll-showcase-share-your-sites-built-with-jekyll/44) Submit your site there.
+
 * [Tom Preston-Werner](http://tom.preston-werner.com/) ([source](http://github.com/mojombo/mojombo.github.io))
 * [überduper](http://danhixon.github.com/) ([source](http://github.com/danhixon/danhixon.github.com))
 * [The Pug Automatic](http://henrik.nyh.se/) ([source](http://github.com/henrik/henrik.nyh.se/) / [Jekyll fork](http://github.com/henrik/jekyll)) – Custom fork with Haml, Sass etc. Single page for tags with per-tag anchors. Single page archive by year/month.
