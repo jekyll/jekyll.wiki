@@ -1,6 +1,6 @@
 It's interesting to see what designs and features others have come up with. Link to Jekyll Themes.
 
-*New themes go at the end.*
+*This page has been replaced [by our showcase on Jekyll Talk](https://talk.jekyllrb.com/t/jekyll-theme-showcase-share-your-jekyll-themes/1382)! Please submit your themes there!
 
 * Git-Wiki: Complete theme for wiki and documentation sites - ([source](https://github.com/Drassil/git-wiki), [demo](http://www.drassil.org/git-wiki/))
 * Jalpc - ([source](https://github.com/Jack614/jalpc_jekyll_theme), [demo](http://www.jarrekk.com))
