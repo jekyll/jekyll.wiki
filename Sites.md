@@ -1,6 +1,8 @@
 It’s interesting to see what designs and features others have come up with. These are links to Jekyll-powered blogs and sites. This page is about learning from the source of others’ blogs.
 
-This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](https://talk.jekyllrb.com/t/jekyll-showcase-share-your-sites-built-with-jekyll/44) Submit your site there.
+We have curated some of our favorites in [Jekyll's showcase](https://jekyllrb.com/showcase/)
+
+This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk.jekyllrb.com/t/jekyll-showcase-share-your-sites-built-with-jekyll/44) Submit your site there.
 
 * [Tom Preston-Werner](http://tom.preston-werner.com/) ([source](http://github.com/mojombo/mojombo.github.io))
 * [überduper](http://danhixon.github.com/) ([source](http://github.com/danhixon/danhixon.github.com))
