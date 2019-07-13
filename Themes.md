@@ -4,5 +4,5 @@ Please submit your themes there!
 You will also find plenty of Jekyll themes on:
 
  - https://github.com/topics/jekyll-themes
- - https://jekylthemes.io
+ - https://jekyllthemes.io
  - http://jekyllthemes.org
