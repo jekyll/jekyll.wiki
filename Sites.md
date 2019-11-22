@@ -274,7 +274,6 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [Ronan Berder](http://teddy.fr/) ([source](http://github.com/hunvreus/hunvreus.github.com)) – Personal blog
 * [Salvatore Gentile](http://salgnt.github.io) ([source](https://github.com/SalGnt/salgnt.github.io)) – Personal blog.
 * [WeedyGarden](http://weedygarden.net/) ([source](https://github.com/erunyon/erunyon.github.com)) – Blogging about web development by Erik Runyon
-* [Blind Alley Graffiti](http://darylyeo.com) ([source](https://github.com/jianxioy/jianxioy.github.com)) – Daryl Yeo’s personal blog
 * [Fanfare Fantastique](http://fanfarefantastique.com/) ([source](https://github.com/ricardmo/ricardmo.github.com)) – Marc-Olivier Ricard’s personal blog
 * [Alessandro Di Martino](http://alessandrodimartino.com/) ([source](https://github.com/zeis/zeis.github.com)) – Personal blog. Easy forkable and reusable Jekyll theme.
 * [Brett Hardin](http://bretthard.in/) ([source](https://github.com/bhardin/bhardin.github.com)) – Personal blog, theme made from scratch.
