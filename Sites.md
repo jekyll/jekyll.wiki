@@ -24,7 +24,6 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [zegoggl.es](http://zegoggl.es) ([source](http://github.com/jberkel/zegoggl.es) / [Jekyll fork](http://github.com/jberkel/jekyll/)) – Based on Henrik’s [fork](http://github.com/henrik/jekyll) and [blog](http://henrik.nyh.se/).
 * [Uberobert](http://www.uberobert.com) ([source](htmatps://github.com/rbirnie/uberobert.com)) – My blog, using twitter bootstrap.
 * [ChenJun(Zhu8)’s Web](http://chenjun.com) ([source](https://github.com/zhu8/zhu8.github.io)) – Zhu8’s Website, using bootstrap & Themed with minimal with Mobile vision (中文用户可参考，已优化中文使用).
-* [Ewerton Nascimento](http://ewertonorg.github.io/)([source](https://github.com/ewertonorg/ewertonorg.github.io)) My regularly updated personal blog, talks, open source.
 * [Tom Ward](http://tomafro.net/) ([source](http://github.com/tomafro/tomafro.net)) – Fully featured blog using a Rakefile to generate index pages (of tags, years and months), custom tags to help display posts, and capistrano to publish.
 * [koraktor](http://koraktor.github.com/) ([source](http://github.com/koraktor/koraktor.github.com))
 * [Cory Ondrejka](http://cory.github.com/) ([source](http://github.com/cory/cory.github.com/tree/master)) – My regularly updated personal blog, talks, open source projects, etc...
@@ -32,15 +31,12 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [Jason Rudolph](http://jasonrudolph.com/) ([source](http://github.com/jasonrudolph/jasonrudolph.com)) – Tags implemented with JavaScript to build URL for Google Custom Search Engine.
 * [George Ornbo](http://shapeshed.github.com/) ([source](http://github.com/shapeshed/shapeshed.github.com/)) – An experimental site for George Ornbo’s open source code using HTML5, CSS3 and JSON. Integrates with Lighthouse for ticketing.
 * [Ali Polatel](http://alip.github.com/) ([source](http://github.com/alip/alip.github.com/tree/master))
-* [Under the hat, a weblog written by 10to1](http://blog.10to1.be) ([source](http://github.com/10to1/10to1.github.com))
 * [Michael Dwan](http://michaeldwan.com/) ([source](http://github.com/michaeldwan/michaeldwan.github.com)) – Personal site and blog of Michael Dwan.
 * [AppDen](http://appden.com/) ([source](http://github.com/appden/appden.github.com))
 * [Kaspar Schiess](http://blog.absurd.li/) ([source](http://github.com/kschiess/blog.absurd.li)) – Very minimal theme, using a haml/sass enabled fork.
 * [Ben Ubois](http://benubois.com/) ([source](https://github.com/benubois/benubois.github.com))
 * [Claudio Baccigalupo](http://claudiob.github.com/) ([source](http://github.com/claudiob/claudiob.github.com/tree/master)) – My portfolio of Github source code projects.
-* [Mislav Marohnić](http://mislav.uniqpath.com/) ([source](http://github.com/mislav/mislav.github.com)) – Programming blog.
 * [John Duff](http://jduff.github.com/) ([source](http://github.com/jduff/jduff.github.com))
-* [johng Blog](http://www.johng.co.uk) ([source](http://github.com/john-griffin/johng.co.uk/tree/gh-pages)) – Based on Tom’s original Jekyll with added compass+sass.
 * [Mark Olesen](http://olesenm.github.com/) ([source](http://github.com/olesenm/olesenm.github.com)) – Simple blog with links to other github project pages.
 * [Domain51](http://domain51.com/) ([source](http://github.com/tswicegood/domain51.com/)) – Site for tswicegood’s business.
 * [Mottr.am](http://mottr.am/) ([source](http://github.com/mottram/mottram)) – A weblog with comments via Twitter hashtags.
@@ -50,10 +46,7 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [Ruby on ZiGzAg](http://zigzag.github.com/) ([source](http://github.com/zigzag/zigzag.github.com/))
 * [wulfovitch.net](http://wulfovitch.net/) ([source](http://github.com/wulfovitch/wulfovitch.net)) / [fork](http://github.com/tatey/jekylless) – Personal blog covering programming topics
 * [Drivemeup carpooling](http://drivemeup.github.com/) ([source](http://github.com/drivemeup/drivemeup.github.com)) – Drivemeup Blog (English and French).
-* [mojobojo](http://boj.github.com/) ([source](http://github.com/boj/boj.github.com)) – Simple personal blog.
-* [senoj.net](http://www.senoj.net/) ([source](http://github.com/stephenjones/stephenjones.github.com)) – Stephen Jones’s personal blog.
 * [Balinterdi](http://balinterdi.com/) ([source](http://github.com/balinterdi/balinterdi.github.com)) – Balint Erdi’s personal tech blog.
-* [alpinegizmo.com](http://alpinegizmo.com/) ([source](http://github.com/alpinegizmo/alpinegizmo.com)) – David Anderson’s personal blog.
 * [h313.github.io](http://h313.github.io/) ([source](https://github.com/h313/h313.github.io)) - Haoda Wang's personal site.
 * [Golf Application Server Documentation](http://golf.github.com/) ([source](http://github.com/golf/golf.github.com)) – Documentation for Golf app developers.
 * [Jesse Storimer’s Bloggings](http://jstorimer.com/) ([source](http://github.com/jstorimer/jstorimer.com)) – Tech Blog.
@@ -66,7 +59,6 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [Rich Grundy](https://www.richgrundy.com/) ([source](https://github.com/RichGuk/richguk.github.io)) – Personal blog of @RichGuk.
 * [Andrew Heiss](http://www.andrewheiss.com/) ([source](http://github.com/andrewheiss/ah-jekyll) / [Jekyll fork](http://github.com/andrewheiss/jekyll)) – Custom fork that allows for custom Ruby filters in /_lib/, making tag pages simple. Also has support for caching Pygments.Uses a rakefile for deploying and building..
 * [Ronin](http://ronin-ruby.github.com/) ([source](http://github.com/ronin-ruby/ronin-ruby.github.com/)) – Project website for Ronin, a Ruby platform for exploit development and security research.
-* [Kodfabrik Blog](http://io.kodfabrik.com/) ([source](http://github.com/azer/io.kodfabrik.com), [posts](http://github.com/azer/posts))
 * [ESWAT](http://eswat.ca/) ([source](http://github.com/eswat/deunan)) – Simple blog and stuff about me (my site has changed but I forked the original theme in the source link).
 * [Provence Linux User Group](http://plugfr.org/) ([source](http://github.com/plug/plugfr.org/)) – Website of a french LUG with posts, categories, RSS feed, sitemap, Googe CSE...
 * [Squeryl](http://squeryl.org/) ([source](http://github.com/max-l/Squeryl/tree/gh-pages)) – A Scala DSL for interacting with databases (Scala Query Language)
@@ -82,7 +74,6 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [Mihail Szabolcs](http://szabster.net/) ([source](http://github.com/icebreaker/icebreaker.github.com))
 * [Ben Hoskings](http://ben.hoskings.net/) ([source](http://github.com/benhoskings/benhoskin.gs))
 * [John Griffiths](http://red91.com/) ([source](https://github.com/johnantoni/red91.com))
-* [Brighter Planet](http://brighterplanet.com/) – Runs its blog [Safety in Numbers](http://numbers.brighterplanet.com/) ([source](http://github.com/brighterplanet/numbers)) and its static [developer site](http://brighterplanet.github.com/) ([source](http://github.com/brighterplanet/brighterplanet.github.com)) with Jekyll.
 * [unwiredcouch.com](http://unwiredcouch.com/) ([source](https://github.com/mrtazz/mrtazz.github.com))
 * [Scott Tesoriere](http://tesoriere.com/) ([source](http://github.com/scottkf/tesoriere.com)) – Tags with spaces.
 * [Danish Khan](http://danishkhan.org/) ([source](http://github.com/danishkhan/danishkhan.github.com)) – I blog about ruby, rails, sinatra and startup culture. I am using the octopress blogging framework.
@@ -94,16 +85,12 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [zerothabhishek](http://zerothabhishek.github.com/) ([source](http://github.com/zerothabhishek/zerothabhishek.github.com))
 * [Monkey Snatch Banana](http://www.monkeysnatchbanana.com/) ([source](http://github.com/SeanTAllen/MonkeySnatchBanana.com)) – Personal blog that integrates compass via rake.
 * [Matthias Endler](http://www.matthias-endler.de/) ([source](http://github.com/mre/mre.github.com)) – Blog created by purple unicorns with lots of open source love.
-* [Hacker News Resources](http://hnresources.com/) ([source](http://github.com/yatsyk/HNResources/tree/gh-pages)) – Directory of resources related to Hacker News.
 * [The prometheus Image Archive](http://prometheus-bildarchiv.de) ([source](https://github.com/prometheus-ev/promhp))
 * [Bjorn Arneson](http://bjornarneson.com/) ([source](https://github.com/bjornarneson/bjornarneson.github.com)) – Personal website
-* [Jason Graham](http://jason.the-graham.com/) ([source](https://github.com/jasongraham/blog)) – Personal blog. Uses the [kramdown](http://kramdown.rubyforge.org/) Markdown interpreter.
+* [Jason Graham](http://jason.the-graham.com/) ([source](https://github.com/jasongraham/blog)) – Personal blog. Uses the [kramdown](https://kramdown.gettalong.org/) Markdown interpreter.
 * [Christopher H. Laco](http://chrislaco.com/) ([source](https://github.com/claco/claco.github.com)) – Converted from MT txt file w/converted comments to Disqus + Jekyll/Jekyll.vim/Liquid patches.
 * [A Developer’s Diary](http://foobarnbaz.com/) ([source](https://github.com/semk/semk.github.com)) – A jekyll powered blog by Sreejith Kesavan
-* [Andrei Zvonimir Crnkovic](http://andreicek.eu/) ([source](https://github.com/andreicek/andreicek.github.com)) – Personal website
 * [Brian Clapper’s blog](http://brizzled.clapper.org/) ([source](https://github.com/bmc/brizzled)) – [personal web site](http://www.clapper.org/) and [company web site](http://www.ardentex.com/).
-* [saberma](http://saberma.me/) ([source](https://github.com/saberma/saberma.github.com)) – (马海波) Personal blog in China.
-* [Clint Shryock’s super awesome ‘site/blog’](http://ctshryock.com/) ([source](https://github.com/ctshryock/ctshryock.com))
 * [derrickj’s website](http://www.hillcrestlab.com/) ([source](https://github.com/derrickj/hillcrestlab.com)) – My site/blog. Has an Atom feed and has a few posts with published time specified.
 * [MetaSkills.net](http://metaskills.net/) ([source](https://github.com/metaskills/metaskills.net))
 * [Corin Cole](http://www.corincole.com/) ([source](https://github.com/corincole/corincole.com)) – Personal blog/profile.
@@ -113,14 +100,12 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [Dave Lim](http://dlimiter.net/) ([source](https://github.com/dlimiter/dlimiter.net))
 * [Sparanoid](http://sparanoid.com/) ([source](https://github.com/sparanoid/sparanoid.com)) – Tunghsiao Liu (劉通曉) personal blog about web designs, freehand drawings and other interesting gadgets.
 * [Gonzalo Rodríguez](http://nerian.es) ([source](https://github.com/Nerian/nerian.github.com)) – Freelance Ruby Developer.
-* [Exolucere](http://exolucere.ca/) ([source](https://github.com/robru/robru.github.com)) – Robert Park’s photography portfolio.
 * [redbluemagenta](http://redbluemagenta.com/) ([source](https://github.com/cparedes/redbluemagenta-new)) – Christian Paredes’s system administration blog.
 * [yelyah](http://yelyah.com/) ([source](https://github.com/hayley/yelyah.com)) – singer/songwriter posting new music everyday.
-* [Vern’s Blog](http://du1abadd.org/) ([source](https://github.com/s5unty/du1abadd.org)) – Based on Alip’s [fork](https://github.com/alip/alip.github.com).
+* [Vern’s Blog](http://du1abadd.org/) ([source](https://github.com/s5unty/du1abadd.org)) 
 * [c00kiemon5ter’s masterplan](http://c00kiemon5ter.github.com/) ([source](https://github.com/c00kiemon5ter/c00kiemon5ter.github.com)) – The life of a cookie.
 * [Georges Auberger](http://auberger.com/) ([source](https://github.com/georges/auberger.com)) – Blog and personal site.
 * [Rioki’s Corner](http://www.rioki.org/) ([source](https://github.com/rioki/www.rioki.org)) – Sean [Rioki[ Farrell’s personal website and blog.
-* [A Day Without Chocolate](http://code.hardikr.com/) ([source](https://github.com/hardikr/hardikr.github.com)) – Personal Blog.
 * [Stefano Verna](http://stefanoverna.com/) ([source](https://github.com/stefanoverna/stefanoverna.com)) – Personal blog.
 * [Philippe Mongeau](http://phmongeau.github.com/) ([source](https://github.com/phmongeau/phmongeau.github.com)) – Personal Blog and portfolio.
 * [Patrick Mulder](http://thinkingonthinking.com/) ([source](https://github.com/mulderp/mulderp.github.com))
@@ -157,22 +142,19 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [Thomas Mango](http://thomasmango.com/) ([source](https://github.com/tsmango/thomasmango.com)) – Personal site of Thomas Mango.
 * [Thomas Kerpe](http://toke.de) ([source](https://github.com/toke/toke.github.com)) – Personal site and blog.
 * [Marcin Pietraszek](http://marcin.pietraszek.pl) ([source](https://github.com/kbl/kbl.github.com)) – Personal site of Marcin Pietraszek hosted on github.
-* [Eli Naeher](http://flyoverblues.com/) ([source](https://github.com/enaeher/fb)) – Personal blog.
 * [Ellis Berner](http://ellisberner.com/) ([source](https://github.com/maletor/maletor.github.com)) – Blog and portfolio.
-* [DirectStupid.net](http://directstupid.net) ([source](https://github.com/hongguang/hongguang.github.com)) – A chemist thinks in open.
 * [ArunRocks](http://arunrocks.com/) ([source](https://github.com/arocks/arunrocks)) – Arun Ravindran’s personal blog using tags for related pages.
 * [Jigar Patel](http://jigarpatel.in) ([source](http://github.com/jagira/jagira.github.com)) – Personal blog.
 * [David Lynch](http://davidlynch.org/) ([source](http://github.com/kemayo/davidlynch.org)) – Blog and website for David Lynch. Meddles with pagination, tags, and related posts. Includes a complete port of the WordPress toolbox theme, if anyone wants to reuse their styles with it.
 * [Carl Groner](http://carlgroner.me/) ([source](https://github.com/cgroner/cgroner.github.com)) – Personal Site.
 * [Robert Boloc](http://robertboloc.github.com/) ([source](https://github.com/robertboloc/robertboloc.github.com)) – Blog & Playground.
-* [Andrey Glauzer](http://andreyglauzer.com.br/) ([source](http://github.com/andreyglauzer/andreyglauzer.github.io))
 * [James Moss](http://jamesmoss.co.uk) ([source](https://github.com/jamesmoss/jamesmoss.github.com)) – Personal blog.
 * [Stéphane R. Richard](http://www.zanshine.com/) ([source](https://zanshine@github.com/zanshine/zanshine-jekyll-website)) – French CG Artist, Musician and Programmer.
 * [OpenideaL](http://www.openidealapp.com/) ([source](https://github.com/linnovate/openidealapp/tree/gh-pages)) – Landing page of OpenideaL – an open source idea management system, powered on Drupal 7.
 * [abhidsm](http://abhidsm.github.com/) ([source](https://github.com/abhidsm/abhidsm.github.com)) – Personal Blog. iPhone, Android devices and laptop.
 * [Minimalist theme](http://stephan83.github.com/) ([source](https://github.com/stephan83/stephan83.github.com) / [instructions](http://stephan83.github.com/12-07-2011/use-this-theme-on-github.html))
 * [Alexcp.com](http://alexcp.com/) ([source](https://github.com/alexcp/alexcp-blog)) – Personal Blog.
-* Flatterline ([source](https://github.com/flatterline/flatterline.com)) – A [Ruby on Rails development company](http://flatterline.com/) website and blog. Includes a few custom [Jekyll plugins](https://github.com/flatterline/jekyll-plugins) written specifically for company websites (e.g., project portfolio, team page, etc.).
+* Flatterline ([source](https://github.com/flatterline/flatterline.com)) – A Ruby on Rails development company website and blog. Includes a few custom [Jekyll plugins](https://github.com/flatterline/jekyll-plugins) written specifically for company websites (e.g., project portfolio, team page, etc.).
 * [似水流年blog](http://codewu.com) ([source](https://github.com/cinowu/cinowu.github.io)) – Personal Blog (Chinese blog, 中文博客)
 * [ImPua’s blog](http://pua.github.io) ([source](https://github.com/pua/pua.github.com)) – Geeks get laid (Chiness blog, 中文博客)
 * [Ganz-Sicher.Net](http://ganz-sicher.net/blog/) ([source](https://github.com/pylight/gsn)) – Personal Blog (German) about Linux and OpenSource.
@@ -551,7 +533,6 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [Mikowl](http://mikowl.com) ([source](https://github.com/mikowl/jekyll-mikowl)) – My personal blogsite on front end design and development.
 * [Yunspace](http://yunspace.com) ([source](https://github.com/yunspace/yunspace.github.io)) – Yun Zhi Lin’s dev blog on java, web services and cloud
 * [Mig Reyes](http://mig.io) ([source](https://github.com/migreyes/migreyes)) – The personal site and portfolio of Mig Reyes, Designer at Basecamp.
-* [Cino’s blog](http://codewu.com) ([source](https://github.com/cinowu/cinowu.github.io)) – (Chinese blog, @Beijing, 中文博客).
 * [超哥的个人网站](http://chenlichao.com) ([source](https://github.com/clc3123/chenlichao.com)) – clc3123’s personal site using Jekyll.
 * [ WebMen Blog ](http://blog.wenmen.ir)([source](https://github.com/ALYREZA/blog)) وبلاگ سایت وِب مَن From Iran -> Tehran
 * [Webdesigner DGBRT](http://www.dgbrt.fr) ([source](https://github.com/dagobertrenouf/dgbrt.fr)) – The personal site and portfolio of Dagobert Renouf, freelance webdesigner from France.
