@@ -111,7 +111,6 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [Patrick Mulder](http://thinkingonthinking.com/) ([source](https://github.com/mulderp/mulderp.github.com))
 * [Kinnetica](http://www.kinnetica.com/) ([source](https://github.com/kinnetica/kinnetica.com)) – Michael Levin’s personal website and blog about web development.
 * [spoonfullofpoo.com](http://www.spoonfullofpoo.com/) ([source](https://github.com/kenmickles/spoonfullofpoo.com)) – spoonfullofpoo.com produces lo-fi Internet TV for the discerning viewer. Jekyll produces our blog.
-* [The Setup](http://usesthis.com/) ([source](http://github.com/waferbaby/usesthis/)) – A bunch of nerdy interviews.
 * [mattaust.in](http://mattaust.in/) ([source](http://github.com/maafy6/mattaust.in))
 * [Shallow Thoughts](http://carlosedp.com/) ([source](https://github.com/carlosedp/carlosedp.github.com)) – Carlos Eduardo’s personal blog about tech, development and music.
 * [Leto Labs](http://letolabs.github.com/) ([source](http://github.com/letolabs/letolabs.github.com/)) – New PDX-based startup founded by Jonathan Duke Leto
@@ -398,10 +397,8 @@ This page has been replaced by [our Jekyll Showcase on Jekyll Talk!](http://talk
 * [Vincent Barr](http://vincentbarr.github.io/) ([source](https://github.com/vincentbarr/vincentbarr.github.com)) – Vincent Barr’s personal website.
 * [Jekyll Version of Pattern Primer](http://patternprimer.oliverpattison.org/) ([source](https://github.com/opattison/Pattern-Primer-Jekyll)) – a design communication tool based on the Pattern-Primer project by adactio
 * [Devi Fashion](http://devifashion.co.in/) ([source](https://github.com/madhur/devifashion/tree/gh-pages)) – An Indian fashion store website.
-* [Catherine Zhao – The Crazy Thinker](http://cathvoilet.github.io/) ([source](https://github.com/cathvoilet/cathvoilet.github.com)) – a Chinese girl’s tech blog
 * [David Ensinger](http://davidensinger.com/) ([source](https://github.com/davidensinger/davidensinger.github.io)) – Personal blog
 * [Art Chaidarun](http://chaidarun.com/) ([source](https://github.com/artnc/personal-website)) – Personal website
-* [/dev/ttyUSB0](http://devttyusb0.com/) ([source](https://github.com/kabrooski/kabrooski.github.io)) – Electronics and programming personal blog, with posts built with personal [post creator](https://gist.github.com/kabrooski/6107707)
 * [Csongor Bartus](http://its-csongor.com) ([source](https://github.com/metamn/cs)) – A freelance web designer & developer portfolio
 * [eyeshalfclosed.com](http://eyeshalfclosed.com) ([source](https://github.com/emaadmanzoor/blog)) – Blog: responsive, minimal, black & white, LaTeX-enabled, tags page, design based on [Medium](http://medium.com).
 * [apptamers](http://apptamers.com) ([source](https://github.com/apptamers/apptamers.com)) – Company web site: Ruby on Rails applications, web services, api, mobile apps
